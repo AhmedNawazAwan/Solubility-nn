@@ -75,7 +75,12 @@ def scaffold_split(smiles: list[str], seed: int, fractions=(0.8, 0.1, 0.1)) -> S
             val += group
         else:
             test += group
-    return Split(np.sort(train), np.sort(val), np.sort(test))
+    if not train or not val or not test:
+        raise ValueError(
+            f"Scaffold split produced an empty subset (sizes {len(train)}/{len(val)}/{len(test)}); "
+            "the dataset has too few distinct scaffolds for these split fractions."
+        )
+    return Split(*(np.sort(np.asarray(s, dtype=int)) for s in (train, val, test)))
 
 
 def make_split(kind: str, smiles: list[str], seed: int, fractions=(0.8, 0.1, 0.1)) -> Split:
