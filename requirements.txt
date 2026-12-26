@@ -1,0 +1,10 @@
+# Exact versions used to produce the results reported in the project report
+# (Python 3.13, CPU-only). Newer versions will usually work, but numbers can
+# differ slightly because of library and floating-point changes.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+torch==2.16.0
+rdkit==2026.9.3
+matplotlib==3.11.2
+pytest==9.1.1
