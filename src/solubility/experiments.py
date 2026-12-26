@@ -185,22 +185,24 @@ def run_one(ctx: Context, split_kind: str, seed: int, feat: str, model_name: str
 
 
 # --------------------------------------------------------------------------- stages
-def run_stage(cfg: dict, stage: str, models: list[str] | None = None) -> None:
-    """Run all not-yet-finished settings of a stage, appending results to ``results/raw``."""
+def run_stage(cfg: dict, stage: str, models: list[str] | None = None, reverse: bool = False) -> None:
+    """Run all not-yet-finished settings of a stage, appending results to ``results/raw``.
+
+    Finished settings are re-read from disk before every run, so several processes can share one
+    plan: start a second process with ``reverse=True`` to work through the plan from the other end.
+    """
     torch.set_num_threads(cfg["num_threads"])
     ctx = Context(cfg)
     raw_dir = ensure_dir(resolve(cfg["output_dir"]) / "raw")
     todo = [p for p in plan(stage, cfg) if models is None or p[3] in models]
-    done_cache: dict[str, set] = {}
+    if reverse:
+        todo = todo[::-1]
     for n, (split, seed, feat, model) in enumerate(todo, 1):
         path = raw_dir / f"{model.lower()}.jsonl"
-        if model not in done_cache:
-            done_cache[model] = {(r["split"], r["seed"], r["features"]) for r in read_jsonl(path)}
-        if (split, seed, feat) in done_cache[model]:
+        if (split, seed, feat) in {(r["split"], r["seed"], r["features"]) for r in read_jsonl(path)}:
             continue
         record = run_one(ctx, split, seed, feat, model)
         append_jsonl(record, path)
-        done_cache[model].add((split, seed, feat))
         m = record["metrics"]["test"]
         log.info(
             "[%d/%d] %-8s %-9s %-9s seed=%d | test RMSE %.3f MAE %.3f R2 %.3f | %.0fs",

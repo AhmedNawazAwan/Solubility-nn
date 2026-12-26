@@ -8,6 +8,7 @@ overfit-check     show that the MLP can memorise a tiny subset (training-loop sa
 run               run experiments: ``--stage core|scaffold|seeds|features|gnn|all``
 summarize         aggregate raw results into the summary tables
 figures           create all figures (and the error analysis)
+report-data       export every number used by the report to ``results/report_data.json``
 """
 from __future__ import annotations
 
@@ -46,7 +47,7 @@ def _cmd_run(cfg, args):
     from .experiments import run_stage
 
     models = [m.strip().upper() for m in args.models.split(",")] if args.models else None
-    run_stage(cfg, args.stage, models)
+    run_stage(cfg, args.stage, models, reverse=args.reverse)
 
 
 def _cmd_summarize(cfg, args):
@@ -59,8 +60,14 @@ def _cmd_figures(cfg, args):
     from .analysis import error_analysis
     from .plots import make_all_figures
 
+    error_analysis(cfg)      # first: it writes the worst-prediction table used by one of the figures
     make_all_figures(cfg)
-    error_analysis(cfg)
+
+
+def _cmd_report_data(cfg, args):
+    from .analysis import export_report_data
+
+    export_report_data(cfg)
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -73,9 +80,11 @@ def main(argv: list[str] | None = None) -> None:
     run = sub.add_parser("run")
     run.add_argument("--stage", default="core", choices=["core", "scaffold", "seeds", "features", "gnn", "all"])
     run.add_argument("--models", default=None, help="comma-separated subset, e.g. RF,MLP or GNN")
+    run.add_argument("--reverse", action="store_true", help="process the plan from the end (to share work between processes)")
     run.set_defaults(func=_cmd_run)
     sub.add_parser("summarize").set_defaults(func=_cmd_summarize)
     sub.add_parser("figures").set_defaults(func=_cmd_figures)
+    sub.add_parser("report-data").set_defaults(func=_cmd_report_data)
 
     args = parser.parse_args(argv)
     cfg = load_config(args.config)

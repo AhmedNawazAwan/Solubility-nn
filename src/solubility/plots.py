@@ -125,24 +125,27 @@ def fig_model_comparison(cfg: dict) -> None:
     splits = [s for s in ("random", "scaffold") if s in set(df["split"])]
     fig, axes = plt.subplots(1, len(splits), figsize=(5.4 * len(splits), 3.8), sharey=True, squeeze=False)
     feats = [f for f in FEATURE_ORDER if f in set(df["features"])]
+    models = ("RF", "MLP", "GNN")
     for ax, split in zip(axes[0], splits):
         d = df[df["split"] == split]
         width, rng = 0.26, np.random.RandomState(0)
-        for k, model in enumerate(("RF", "MLP", "GNN")):
-            xs, means, sds = [], [], []
-            for xi, feat in enumerate(feats):
+        legend_done: set[str] = set()
+        for xi, feat in enumerate(feats):
+            present = [m for m in models if len(d[(d["model"] == m) & (d["features"] == feat)])]
+            for k, model in enumerate(present):
                 vals = d[(d["model"] == model) & (d["features"] == feat)]["test_rmse"].to_numpy()
-                if len(vals) == 0:
-                    continue
-                x = xi + (k - 1) * width
-                xs.append(x), means.append(vals.mean()), sds.append(vals.std(ddof=1) if len(vals) > 1 else 0.0)
+                x = xi + (k - (len(present) - 1) / 2) * width   # centre the bars of each group
+                sd = vals.std(ddof=1) if len(vals) > 1 else 0.0
+                ax.bar(x, vals.mean(), width=width * 0.92, yerr=sd, color=COLORS[model], alpha=0.9, capsize=3,
+                       label=None if model in legend_done else model, zorder=2)
+                legend_done.add(model)
                 ax.scatter(x + rng.uniform(-0.05, 0.05, len(vals)), vals, s=10, color="black", alpha=0.45, zorder=3)
-            if xs:
-                ax.bar(xs, means, width=width * 0.92, yerr=sds, color=COLORS[model], alpha=0.9, capsize=3, label=model, zorder=2)
         ax.set_xticks(range(len(feats)), [FEATURE_LABELS[f] for f in feats])
         ax.set(title=f"{split.capitalize()} split", ylabel="Test RMSE (log S units)")
-        ax.set_ylim(bottom=0)
-        ax.legend(frameon=False, ncol=3, loc="upper center")
+        ax.legend(frameon=False, ncol=3, loc="upper right")
+    top = 1.18 * max(df.groupby(["split", "model", "features"])["test_rmse"].agg(lambda v: v.mean() + (v.std(ddof=1) if len(v) > 1 else 0)).max(),
+                     df["test_rmse"].max())
+    axes[0][0].set_ylim(0, top)
     fig.tight_layout()
     fig.savefig(_fig_dir(cfg) / "fig4_model_comparison.png")
     plt.close(fig)
@@ -157,10 +160,17 @@ def fig_worst_molecules(cfg: dict, n: int = 8) -> None:
     if not path.exists():
         return
     w = pd.read_csv(path).head(n)
-    mols = [Chem.MolFromSmiles(s) for s in w["smiles"]]
-    legends = [f"{str(i)[:24]}\nmeasured {t:.2f} | predicted {p:.2f}" for i, t, p in zip(w["id"], w["y_true"], w["y_pred"])]
-    img = Draw.MolsToGridImage(mols, molsPerRow=4, subImgSize=(320, 260), legends=legends)
-    img.save(_fig_dir(cfg) / "fig5_worst_predictions.png")
+    cols = 4
+    rows = int(np.ceil(len(w) / cols))
+    fig, axes = plt.subplots(rows, cols, figsize=(3.1 * cols, 2.7 * rows), squeeze=False)
+    for ax in axes.ravel():
+        ax.axis("off")
+    for ax, (_, r) in zip(axes.ravel(), w.iterrows()):
+        ax.imshow(Draw.MolToImage(Chem.MolFromSmiles(r["smiles"]), size=(420, 300)))
+        ax.set_title(f"{str(r['id'])[:32]}\nmeasured {r['y_true']:.2f}, predicted {r['y_pred']:.2f}", fontsize=9, fontweight="normal")
+    fig.tight_layout()
+    fig.savefig(_fig_dir(cfg) / "fig5_worst_predictions.png")
+    plt.close(fig)
 
 
 def make_all_figures(cfg: dict) -> None:

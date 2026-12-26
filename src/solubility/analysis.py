@@ -8,7 +8,8 @@ import pandas as pd
 
 from .config import resolve
 from .data import load_clean
-from .features import descriptor_matrix
+from .features import descriptor_matrix, ecfp_matrix
+from .splits import murcko_scaffold
 from .utils import read_jsonl, write_json
 
 METRICS = ("mae", "rmse", "r2")
@@ -33,6 +34,8 @@ def load_results(cfg: dict) -> pd.DataFrame:
     df = pd.DataFrame(rows)
     if df.empty:
         return df
+    # Two processes may (rarely) finish the same setting; the runs are deterministic, keep the first.
+    df = df.drop_duplicates(["split", "seed", "features", "model"], keep="first")
     df["_o"] = df["model"].map(MODEL_ORDER) * 10 + df["features"].map(FEATURE_ORDER)
     return df.sort_values(["split", "seed", "_o"]).drop(columns="_o").reset_index(drop=True)
 
@@ -72,6 +75,10 @@ def _paired_differences(df: pd.DataFrame) -> pd.DataFrame:
         ("MLP", "ecfp+desc", "RF", "ecfp+desc"),
         ("GNN", "graph", "MLP", "ecfp"),
         ("GNN", "graph", "RF", "ecfp"),
+        ("GNN", "graph", "RF", "desc"),
+        ("GNN", "graph", "MLP", "desc"),
+        ("GNN", "graph", "RF", "ecfp+desc"),
+        ("GNN", "graph", "MLP", "ecfp+desc"),
         ("MLP", "desc", "MLP", "ecfp"),
         ("MLP", "ecfp+desc", "MLP", "ecfp"),
         ("RF", "desc", "RF", "ecfp"),
@@ -98,6 +105,40 @@ def _paired_differences(df: pd.DataFrame) -> pd.DataFrame:
                 }
             )
     return pd.DataFrame(rows)
+
+
+def export_report_data(cfg: dict) -> dict:
+    """Collect every number used in the final report into ``results/report_data.json``."""
+    out = resolve(cfg["output_dir"])
+    df = load_results(cfg)
+
+    def records(frame: pd.DataFrame) -> list[dict]:
+        return json.loads(frame.to_json(orient="records"))  # NaN -> null
+
+    def load(name: str):
+        path = out / name
+        return json.loads(path.read_text()) if path.exists() else None
+
+    summary = pd.read_csv(out / "summary_seeds.csv")
+    paired = pd.read_csv(out / "paired_differences.csv")
+    keep = ["split", "model", "features", "seed", "n_train", "n_val", "n_test", "seconds", "n_params",
+            "best_epoch", "epochs_run", "hyperparameters"] + [f"{s}_{m}" for s in ("train", "val", "test") for m in METRICS]
+    clean = load_clean(cfg)
+    logp = descriptor_matrix(clean["smiles"].tolist())[:, 1]
+    data = {
+        "logp_target_pearson_r": float(np.corrcoef(logp, clean["y"].to_numpy())[0, 1]),
+        "n_acyclic_molecules": int(sum(murcko_scaffold(s) == "" for s in clean["smiles"])),
+        "data_report": load("data_report.json"),
+        "summary": records(summary),
+        "paired": records(paired),
+        "runs": records(df[keep]),
+        "backprop": load("backprop_check.json"),
+        "overfit_check": load("overfit_check.json"),
+        "error_analysis": load("error_analysis.json"),
+        "config": cfg,
+    }
+    write_json(data, out / "report_data.json")
+    return data
 
 
 # ---------------------------------------------------------------- error analysis
@@ -153,6 +194,40 @@ def error_analysis(cfg: dict, split: str = "random", features: str = "ecfp") -> 
             str(i) for i in top["id"] if int(clean.loc[clean["id"] == i, "n_merged"].iloc[0]) > 1
         ] if (clean["id"].isin(top["id"])).any() else [],
     }
+    # Fingerprint collisions: distinct molecules that receive an *identical* ECFP bit vector (for example
+    # long linear alkanols) can never be told apart by a fingerprint model, whatever its capacity.
+    f = cfg["features"]
+    fp = ecfp_matrix(clean.reset_index()["smiles"].tolist(), f["ecfp_radius"], f["ecfp_bits"])
+    groups: dict[bytes, list[int]] = {}
+    for i, row in enumerate(fp):
+        groups.setdefault(row.tobytes(), []).append(i)
+    colliding = [g for g in groups.values() if len(g) > 1]
+    y_all = clean["y"].to_numpy()
+    spreads = [float(y_all[g].max() - y_all[g].min()) for g in colliding]
+    largest = max(colliding, key=lambda g: y_all[g].max() - y_all[g].min()) if colliding else []
+    ids = clean["id"].to_numpy()
+    result["fingerprint_collisions"] = {
+        "n_molecules": int(len(fp)),
+        "n_distinct_fingerprints": int(len(groups)),
+        "n_groups_with_collisions": int(len(colliding)),
+        "n_molecules_in_collisions": int(sum(len(g) for g in colliding)),
+        "mean_target_spread_in_group": float(np.mean(spreads)) if spreads else 0.0,
+        "max_target_spread_in_group": float(np.max(spreads)) if spreads else 0.0,
+        "largest_spread_group": [[str(ids[i]), float(y_all[i])] for i in largest],
+    }
+
+    # Acyclic molecules never reach the scaffold-split test sets (they share the empty scaffold and are
+    # always assigned to training). How hard are ring-containing molecules in the *random* split?
+    rows = []
+    for model, t in tables.items():
+        ring = np.array([murcko_scaffold(s) != "" for s in t["smiles"]])
+        err = t["y_pred"].to_numpy() - t["y_true"].to_numpy()
+        rows.append({"model": model, "n_acyclic": int((~ring).sum()), "n_ring": int(ring.sum()),
+                     "rmse_acyclic": float(np.sqrt(np.mean(err[~ring] ** 2))),
+                     "rmse_ring": float(np.sqrt(np.mean(err[ring] ** 2))),
+                     "rmse_all": float(np.sqrt(np.mean(err ** 2)))})
+    result["acyclic_vs_ring_in_this_split"] = rows
+
     if "RF" in tables:
         both = mlp.merge(tables["RF"], on=["id", "smiles", "y_true"], suffixes=("_mlp", "_rf"))
         both["ae_mlp"] = (both["y_pred_mlp"] - both["y_true"]).abs()
