@@ -1,0 +1,253 @@
+{
+  "split": "random",
+  "seed": 0,
+  "features": "ecfp",
+  "worst_10_mlp": [
+    {
+      "id": "1-Octadecanol",
+      "smiles": "CCCCCCCCCCCCCCCCCCO",
+      "y_true": -8.4,
+      "y_pred": -3.181,
+      "error": 5.219
+    },
+    {
+      "id": "2,2',3,3',4,4',5,5',6,6'-PCB",
+      "smiles": "Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl",
+      "y_true": -11.6,
+      "y_pred": -7.672,
+      "error": 3.928
+    },
+    {
+      "id": "Dimecron",
+      "smiles": "CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC",
+      "y_true": 0.523,
+      "y_pred": -2.445,
+      "error": -2.968
+    },
+    {
+      "id": "1-Tetradecanol",
+      "smiles": "CCCCCCCCCCCCCCO",
+      "y_true": -5.84,
+      "y_pred": -3.181,
+      "error": 2.659
+    },
+    {
+      "id": "P,P'-DDE",
+      "smiles": "ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1",
+      "y_true": -6.9,
+      "y_pred": -4.382,
+      "error": 2.518
+    },
+    {
+      "id": "Methyl hydrazine",
+      "smiles": "CNN",
+      "y_true": 1.34,
+      "y_pred": -0.939,
+      "error": -2.279
+    },
+    {
+      "id": "cycloheximide",
+      "smiles": "CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1",
+      "y_true": -1.13,
+      "y_pred": -3.304,
+      "error": -2.174
+    },
+    {
+      "id": "Camphor",
+      "smiles": "CC12CCC(CC1=O)C2(C)C",
+      "y_true": -1.96,
+      "y_pred": -3.968,
+      "error": -2.008
+    },
+    {
+      "id": "Phoxim",
+      "smiles": "CCOP(=S)(OCC)ON=C(C#N)c1ccccc1",
+      "y_true": -4.862,
+      "y_pred": -2.924,
+      "error": 1.938
+    },
+    {
+      "id": "1,3-Benzenediol",
+      "smiles": "Oc1cccc(O)c1",
+      "y_true": 0.81,
+      "y_pred": -0.978,
+      "error": -1.788
+    }
+  ],
+  "error_by_solubility_range": [
+    {
+      "model": "RF",
+      "range": "log S < -6 (very insoluble)",
+      "n": 14,
+      "mae": 1.652019015229477,
+      "mean_signed_error": 1.6427775866580483
+    },
+    {
+      "model": "RF",
+      "range": "-6 to -4",
+      "n": 17,
+      "mae": 0.750773056836408,
+      "mean_signed_error": 0.5421831535175077
+    },
+    {
+      "model": "RF",
+      "range": "-4 to -2",
+      "n": 44,
+      "mae": 0.6049129096320343,
+      "mean_signed_error": -0.07414562632275076
+    },
+    {
+      "model": "RF",
+      "range": "log S >= -2 (soluble)",
+      "n": 36,
+      "mae": 0.8843606111111115,
+      "mean_signed_error": -0.7897402870370376
+    },
+    {
+      "model": "MLP",
+      "range": "log S < -6 (very insoluble)",
+      "n": 14,
+      "mae": 1.3150307444857512,
+      "mean_signed_error": 0.9628601020584598
+    },
+    {
+      "model": "MLP",
+      "range": "-6 to -4",
+      "n": 17,
+      "mae": 0.8787609645890699,
+      "mean_signed_error": 0.267525809925107
+    },
+    {
+      "model": "MLP",
+      "range": "-4 to -2",
+      "n": 44,
+      "mae": 0.6190071868171457,
+      "mean_signed_error": -0.1507498154244911
+    },
+    {
+      "model": "MLP",
+      "range": "log S >= -2 (soluble)",
+      "n": 36,
+      "mae": 0.9135616137605561,
+      "mean_signed_error": -0.6419692961016263
+    },
+    {
+      "model": "GNN",
+      "range": "log S < -6 (very insoluble)",
+      "n": 14,
+      "mae": 0.8386371024702406,
+      "mean_signed_error": 0.4511866330118649
+    },
+    {
+      "model": "GNN",
+      "range": "-6 to -4",
+      "n": 17,
+      "mae": 0.5899936476327446,
+      "mean_signed_error": -0.13024787059968293
+    },
+    {
+      "model": "GNN",
+      "range": "-4 to -2",
+      "n": 44,
+      "mae": 0.4022936751033578,
+      "mean_signed_error": -0.008555192912798392
+    },
+    {
+      "model": "GNN",
+      "range": "log S >= -2 (soluble)",
+      "n": 36,
+      "mae": 0.484120770568194,
+      "mean_signed_error": -0.1384264537717704
+    }
+  ],
+  "top_decile": {
+    "n": 11,
+    "mean_heavy_atoms_top": 15.272727012634277,
+    "mean_heavy_atoms_all": 14.0,
+    "share_with_y_below_minus6_top": 0.2727272727272727,
+    "share_with_y_below_minus6_all": 0.12612612612612611,
+    "share_of_total_squared_error": 0.5898034781707312,
+    "ids_with_merged_duplicates": []
+  },
+  "fingerprint_collisions": {
+    "n_molecules": 1117,
+    "n_distinct_fingerprints": 1074,
+    "n_groups_with_collisions": 18,
+    "n_molecules_in_collisions": 61,
+    "mean_target_spread_in_group": 1.3207777777777776,
+    "max_target_spread_in_group": 7.16,
+    "largest_spread_group": [
+      [
+        "1-Heptanol",
+        -1.81
+      ],
+      [
+        "1-Hexanol",
+        -1.24
+      ],
+      [
+        "1-Hexadecanol",
+        -7.0
+      ],
+      [
+        "1-Octanol",
+        -2.39
+      ],
+      [
+        "1-Nonanol",
+        -3.01
+      ],
+      [
+        "1-Tetradecanol",
+        -5.84
+      ],
+      [
+        "1-Octadecanol",
+        -8.4
+      ],
+      [
+        "1-Dodecanol",
+        -4.8
+      ],
+      [
+        "1-Pentadecanol",
+        -6.35
+      ],
+      [
+        "1-Decanol",
+        -3.63
+      ]
+    ]
+  },
+  "acyclic_vs_ring_in_this_split": [
+    {
+      "model": "RF",
+      "n_acyclic": 23,
+      "n_ring": 88,
+      "rmse_acyclic": 1.2690688320323475,
+      "rmse_ring": 1.1716169750813434,
+      "rmse_all": 1.192464019909043
+    },
+    {
+      "model": "MLP",
+      "n_acyclic": 23,
+      "n_ring": 88,
+      "rmse_acyclic": 1.605806957878178,
+      "rmse_ring": 1.018470309089063,
+      "rmse_all": 1.1647563387495472
+    },
+    {
+      "model": "GNN",
+      "n_acyclic": 23,
+      "n_ring": 88,
+      "rmse_acyclic": 0.7229802176466689,
+      "rmse_ring": 0.7148373491057083,
+      "rmse_all": 0.716532210896667
+    }
+  ],
+  "mlp_vs_rf": {
+    "n_test": 111,
+    "mlp_better_on": 53,
+    "correlation_of_abs_errors": 0.7590652428703898
+  }
+}

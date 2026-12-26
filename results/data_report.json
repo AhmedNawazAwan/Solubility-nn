@@ -1,0 +1,65 @@
+{
+  "n_raw": 1128,
+  "n_invalid_removed": 0,
+  "invalid_ids": [],
+  "n_duplicate_groups": 11,
+  "n_duplicate_rows_merged": 11,
+  "duplicate_max_target_spread": 1.03,
+  "duplicate_groups_detail": [
+    {
+      "merged_ids": "Amobarbital|5-Ethyl-5-(3-methylbutyl)barbital",
+      "y_spread": 0.18999999999999995
+    },
+    {
+      "merged_ids": "eucalyptol|1,8-Cineole",
+      "y_spread": 0.10000000000000009
+    },
+    {
+      "merged_ids": "2-bromonaphthalene|2-Bromonapthalene",
+      "y_spread": 0.0
+    },
+    {
+      "merged_ids": "Epiandrosterone|Androsterone",
+      "y_spread": 0.242
+    },
+    {
+      "merged_ids": "mannitol|Sorbitol",
+      "y_spread": 1.03
+    },
+    {
+      "merged_ids": "Dialifor|Dialifos",
+      "y_spread": 0.0
+    },
+    {
+      "merged_ids": "phenobarbital|5-Ethyl-5-phenylbarbital",
+      "y_spread": 0.0
+    },
+    {
+      "merged_ids": "DDD|P,P'-DDD",
+      "y_spread": 0.0
+    },
+    {
+      "merged_ids": "Guaiacol|o-Methoxyphenol",
+      "y_spread": 0.0
+    },
+    {
+      "merged_ids": "probarbital|5-Ethyl-5-isopropylbarbituric acid",
+      "y_spread": 0.06199999999999983
+    },
+    {
+      "merged_ids": "Metronidazole|Metranidazole",
+      "y_spread": 0.040000000000000036
+    }
+  ],
+  "n_final": 1117,
+  "target": {
+    "mean": -3.0500581915846015,
+    "std": 2.095456965333364,
+    "min": -11.6,
+    "q1": -4.31,
+    "median": -2.863,
+    "q3": -1.6,
+    "max": 1.58,
+    "n_outliers_iqr_1_5": 17
+  }
+}

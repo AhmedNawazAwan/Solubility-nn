@@ -1,0 +1,1118 @@
+id,smiles,y,n_merged,y_spread,merged_ids
+Amigdalin,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,-0.77,1,0.0,Amigdalin
+Fenfuram,Cc1occc1C(=O)Nc1ccccc1,-3.3,1,0.0,Fenfuram
+citral,CC(C)=CCCC(C)=CC=O,-2.06,1,0.0,citral
+Picene,c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,-7.87,1,0.0,Picene
+Thiophene,c1ccsc1,-1.33,1,0.0,Thiophene
+benzothiazole,c1ccc2scnc2c1,-1.5,1,0.0,benzothiazole
+"2,2,4,6,6'-PCB",Clc1cc(Cl)c(-c2c(Cl)cccc2Cl)c(Cl)c1,-7.32,1,0.0,"2,2,4,6,6'-PCB"
+Estradiol,CC12CCC3c4ccc(O)cc4CCC3C1CCC2O,-5.03,1,0.0,Estradiol
+Dieldrin,ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,-6.29,1,0.0,Dieldrin
+Rotenone,C=C(C)C1Cc2c(ccc3c2OC2COc4cc(OC)c(OC)cc4C2C3=O)O1,-4.42,1,0.0,Rotenone
+2-pyrrolidone,O=C1CCCN1,1.07,1,0.0,2-pyrrolidone
+2-Chloronapthalene,Clc1ccc2ccccc2c1,-4.14,1,0.0,2-Chloronapthalene
+1-Pentene ,C=CCCC,-2.68,1,0.0,1-Pentene 
+Primidone,CCC1(c2ccccc2)C(=O)NCNC1=O,-2.64,1,0.0,Primidone
+Tetradecane,CCCCCCCCCCCCCC,-7.96,1,0.0,Tetradecane
+2-Chloropropane,CC(C)Cl,-1.41,1,0.0,2-Chloropropane
+2-Methylbutanol,CCC(C)CO,-0.47,1,0.0,2-Methylbutanol
+Benzonitrile,N#Cc1ccccc1,-1.0,1,0.0,Benzonitrile
+Diazinon,CCOP(=S)(OCC)Oc1cc(C)nc(C(C)C)n1,-3.64,1,0.0,Diazinon
+2-Undecanol,CCCCCCCCCC(C)O,-2.94,1,0.0,2-Undecanol
+"2,2',3,4,6-PCB",Clc1ccc(-c2c(Cl)ccc(Cl)c2Cl)c(Cl)c1,-7.43,1,0.0,"2,2',3,4,6-PCB"
+Lenacil,O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,-4.593999999999999,1,0.0,Lenacil
+Phorate,CCOP(=S)(OCC)SCSCC,-4.11,1,0.0,Phorate
+Phenacetin,CCOc1ccc(NC(C)=O)cc1,-2.35,1,0.0,Phenacetin
+Dinitramine,CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],-5.47,1,0.0,Dinitramine
+1-Heptanol,CCCCCCCO,-1.81,1,0.0,1-Heptanol
+Theophylline,Cn1c(=O)c2[nH]cnc2n(C)c1=O,-1.39,1,0.0,Theophylline
+Butethal,CCCCC1(CC)C(=O)NC(=O)NC1=O,-1.661,1,0.0,Butethal
+"P,P'-DDE",ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1,-6.9,1,0.0,"P,P'-DDE"
+Methyl octanoate,CCCCCCCC(=O)OC,-3.17,1,0.0,Methyl octanoate
+"1,4-Diethylbenzene ",CCc1ccc(CC)cc1,-3.75,1,0.0,"1,4-Diethylbenzene "
+Terbufos,CCOP(=S)(OCC)SCSC(C)(C)C,-4.755,1,0.0,Terbufos
+Phenmedipham,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,-4.805,1,0.0,Phenmedipham
+"1,1-Dichloroethylene",C=C(Cl)Cl,-1.64,1,0.0,"1,1-Dichloroethylene"
+1-Methylfluorene,Cc1cccc2c1Cc1ccccc1-2,-5.22,1,0.0,1-Methylfluorene
+Valeraldehyde,CCCCC=O,-0.85,1,0.0,Valeraldehyde
+Diphenylamine,c1ccc(Nc2ccccc2)cc1,-3.504,1,0.0,Diphenylamine
+Fenothiocarb,CN(C)C(=O)SCCCCOc1ccccc1,-3.927,1,0.0,Fenothiocarb
+Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,-4.15,1,0.0,Piperophos
+1-Iodoheptane,CCCCCCCI,-4.81,1,0.0,1-Iodoheptane
+3-Chlorobiphenyl,Clc1cccc(-c2ccccc2)c1,-4.88,1,0.0,3-Chlorobiphenyl
+4-Pentene-1-ol,C=CCCCO,-0.15,1,0.0,4-Pentene-1-ol
+Cyclobutyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCC2)C(=O)N1,-1.655,1,0.0,Cyclobutyl-5-spirobarbituric acid
+menthol,CC1CCC(C(C)C)C(O)C1,-2.53,1,0.0,menthol
+Isopropyl formate,CC(C)OC=O,-0.63,1,0.0,Isopropyl formate
+2-Heptanol ,CCCCCC(C)O,-1.55,1,0.0,2-Heptanol 
+p-Bromoacetanilide,CC(=O)Nc1ccc(Br)cc1,-3.083,1,0.0,p-Bromoacetanilide
+brompyrazone,Nc1cnn(-c2ccccc2)c(=O)c1Br,-3.127,1,0.0,brompyrazone
+nifedipine,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],-4.76,1,0.0,nifedipine
+"2,7-dimethylquinoline",Cc1ccc2ccc(C)nc2c1,-1.94,1,0.0,"2,7-dimethylquinoline"
+1-Octyne ,C#CCCCCCC,-3.66,1,0.0,1-Octyne 
+cyclobarbital,CCC1(C2=CCCCC2)C(=O)NC(=O)NC1=O,-2.17,1,0.0,cyclobarbital
+Chrysene,c1ccc2c(c1)ccc1c3ccccc3ccc21,-8.057,1,0.0,Chrysene
+Bromacil,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O,-2.523,1,0.0,Bromacil
+"2,2',3,3',5,6-PCB",Clc1cccc(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,-8.6,1,0.0,"2,2',3,3',5,6-PCB"
+2-Methylphenol,Cc1ccccc1O,-0.62,1,0.0,2-Methylphenol
+"2,2,5-Trimethylhexane",CC(C)CCC(C)(C)C,-5.05,1,0.0,"2,2,5-Trimethylhexane"
+"1,4-Dimethylnaphthalene ",Cc1ccc(C)c2ccccc12,-4.14,1,0.0,"1,4-Dimethylnaphthalene "
+6-Methylchrysene,Cc1cc2c3ccccc3ccc2c2ccccc12,-6.57,1,0.0,6-Methylchrysene
+2-Pentanone,CCCC(C)=O,-0.19,1,0.0,2-Pentanone
+"2,2',3,3',5,5',6,6'-PCB",Clc1cc(Cl)c(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,-9.15,1,0.0,"2,2',3,3',5,5',6,6'-PCB"
+Methyl butyrate,CCCOC(=O)CC,-0.82,1,0.0,Methyl butyrate
+Triamcinolone,CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C12F,-3.68,1,0.0,Triamcinolone
+p-Aminophenol,Nc1ccc(O)cc1,-0.8,1,0.0,p-Aminophenol
+Benznidazole,O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,-2.81,1,0.0,Benznidazole
+"Atovaquone(0,430mg/ml) - neutral",O=C1C(O)=C(C2CCC(c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21,-5.931,1,0.0,"Atovaquone(0,430mg/ml) - neutral"
+Trietazine,CCNc1nc(Cl)nc(N(CC)CC)n1,-4.06,1,0.0,Trietazine
+Pyrazinamide,NC(=O)c1cnccn1,-0.667,1,0.0,Pyrazinamide
+Carbromal,CCC(Br)(CC)C(=O)NC(N)=O,-2.68,1,0.0,Carbromal
+"2,2'-PCB",Clc1ccccc1-c1ccccc1Cl,-5.27,1,0.0,"2,2'-PCB"
+nitrofurantoin,O=C1CN(N=Cc2ccc([N+](=O)[O-])o2)C(=O)N1,-3.38,1,0.0,nitrofurantoin
+Nitrofen,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,-5.46,1,0.0,Nitrofen
+Camphor,CC12CCC(CC1=O)C2(C)C,-1.96,1,0.0,Camphor
+5-Allyl-5-phenylbarbital,C=CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.369,1,0.0,5-Allyl-5-phenylbarbital
+Pentyl propanoate,CCCCC(=O)OCC,-2.25,1,0.0,Pentyl propanoate
+Isopentyl acetate,CC(=O)OCCC(C)C,-1.92,1,0.0,Isopentyl acetate
+3-Hexanoyloxymethylphenyltoin,CCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-5.886,1,0.0,3-Hexanoyloxymethylphenyltoin
+"2,3',5-PCB",Clc1cccc(-c2cc(Cl)ccc2Cl)c1,-6.01,1,0.0,"2,3',5-PCB"
+1-Bromopropane,CCCBr,-1.73,1,0.0,1-Bromopropane
+Propiconazole,CCCC1COC(Cn2cncn2)(c2ccc(Cl)cc2Cl)O1,-3.4930000000000003,1,0.0,Propiconazole
+Formothion,COP(=S)(OC)SCC(=O)N(C)C=O,-1.995,1,0.0,Formothion
+4-methylpteridine,Cc1ncnc2nccnc12,-0.466,1,0.0,4-methylpteridine
+Thiourea,NC(N)=S,0.32,1,0.0,Thiourea
+p-Xylene ,Cc1ccc(C)cc1,-2.77,1,0.0,p-Xylene 
+"1,2-Diethylbenzene",CCc1ccccc1CC,-3.28,1,0.0,"1,2-Diethylbenzene"
+Hexachloroethane,ClC(Cl)(Cl)C(Cl)(Cl)Cl,-3.67,1,0.0,Hexachloroethane
+Flucythrinate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(OC(F)F)cc1,-6.876,1,0.0,Flucythrinate
+1-Nitropropane,CCC[N+](=O)[O-],-0.8,1,0.0,1-Nitropropane
+Menthone,CC1CCC(C(C)C)C(=O)C1,-2.35,1,0.0,Menthone
+RTI 24,CCN1c2cc(Cl)ccc2NC(=O)c2cccnc21,-5.36,1,0.0,RTI 24
+"2,3-Dichloronitrobenzene",O=[N+]([O-])c1cccc(Cl)c1Cl,-3.48,1,0.0,"2,3-Dichloronitrobenzene"
+thiamylal,C=CCC1(C(C)CCC)C(=O)NC(=S)NC1=O,-3.46,1,0.0,thiamylal
+Fluoranthene,c1ccc2c(c1)-c1cccc3cccc-2c13,-6.0,1,0.0,Fluoranthene
+Propylisopropylether,CCCOC(C)C,-1.34,1,0.0,Propylisopropylether
+"1,3-Dimethylnaphthalene",Cc1cc(C)c2ccccc2c1,-4.29,1,0.0,"1,3-Dimethylnaphthalene"
+diethylstilbestrol,CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1,-4.07,1,0.0,diethylstilbestrol
+Chlorothalonil,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,-5.64,1,0.0,Chlorothalonil
+"2,3',4',5-PCB",Clc1ccc(Cl)c(-c2ccc(Cl)c(Cl)c2)c1,-7.25,1,0.0,"2,3',4',5-PCB"
+styrene oxide,c1ccc(C2CO2)cc1,-1.6,1,0.0,styrene oxide
+Isopropylbenzene ,CC(C)c1ccccc1,-3.27,1,0.0,Isopropylbenzene 
+Deoxycorticosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C(=O)CO)CCC12,-3.45,1,0.0,Deoxycorticosterone
+chlorquinox,Clc1c(Cl)c(Cl)c2nccnc2c1Cl,-5.43,1,0.0,chlorquinox
+L-arabinose,OC1COC(O)C(O)C1O,0.39,1,0.0,L-arabinose
+Dichloromethane,ClCCl,-0.63,1,0.0,Dichloromethane
+1-Ethylnaphthalene ,CCc1cccc2ccccc12,-4.17,1,0.0,1-Ethylnaphthalene 
+Methyl formate,COC=O,0.58,1,0.0,Methyl formate
+o-Nitrophenol,O=[N+]([O-])c1ccccc1O,-1.74,1,0.0,o-Nitrophenol
+thymine,Cc1c[nH]c(=O)[nH]c1=O,-1.506,1,0.0,thymine
+2-Methylpropane,CC(C)C,-2.55,1,0.0,2-Methylpropane
+Inosine,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,-1.23,1,0.0,Inosine
+Ioxynil,N#Cc1cc(I)c(O)c(I)c1,-3.61,1,0.0,Ioxynil
+Niclosamide,O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,-4.7,1,0.0,Niclosamide
+Pentane,CCCCC,-3.18,1,0.0,Pentane
+Phenol,Oc1ccccc1,0.0,1,0.0,Phenol
+2-aminoanthracene,Nc1ccc2cc3ccccc3cc2c1,-5.17,1,0.0,2-aminoanthracene
+theobromine,Cn1cnc2c1c(=O)[nH]c(=O)n2C,-2.523,1,0.0,theobromine
+Isoquinoline,c1ccc2cnccc2c1,-1.45,1,0.0,Isoquinoline
+Anilofos,COP(=S)(OC)SCC(=O)N(c1ccc(Cl)cc1)C(C)C,-4.432,1,0.0,Anilofos
+Hexylbenzene ,CCCCCCc1ccccc1,-5.21,1,0.0,Hexylbenzene 
+2-Chlorobiphenyl,Clc1ccccc1-c1ccccc1,-4.54,1,0.0,2-Chlorobiphenyl
+2-Methyl-1-Pentene,C=C(C)CCC,-3.03,1,0.0,2-Methyl-1-Pentene
+"2,3,4-Trimethylpentane",CC(C)C(C)C(C)C,-4.8,1,0.0,"2,3,4-Trimethylpentane"
+Pentachlorobenzene,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,-5.65,1,0.0,Pentachlorobenzene
+m-Nitrophenol,O=[N+]([O-])c1cccc(O)c1,-1.01,1,0.0,m-Nitrophenol
+1-Decene,C=CCCCCCCCC,-5.51,1,0.0,1-Decene
+Glyceryl triacetate,CC(=O)OCC(COC(C)=O)OC(C)=O,-0.6,1,0.0,Glyceryl triacetate
+dimethirimol,CCCCc1c(C)nc(N(C)C)nc1O,-2.24,1,0.0,dimethirimol
+Cyfluthrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1ccc(F)c(Oc2ccccc2)c1,-7.337000000000001,1,0.0,Cyfluthrin
+Pyridine,c1ccncc1,0.76,1,0.0,Pyridine
+1-Bromoheptane,CCCCCCCBr,-4.43,1,0.0,1-Bromoheptane
+"3,4-Dimethylpyridine",Cc1ccncc1C,0.36,1,0.0,"3,4-Dimethylpyridine"
+Fludrocortisone,CC12CCC(=O)C=C1CCC1C3CCC(O)(C(=O)CO)C3(C)CC(O)C12F,-3.43,1,0.0,Fludrocortisone
+ethiofencarb,CCSCc1ccccc1OC(=O)NC,-2.09,1,0.0,ethiofencarb
+Malonic acid diethylester,CCOC(=O)CC(=O)OCC,-0.82,1,0.0,Malonic acid diethylester
+d-Limonene,C=C(C)C1CC=C(C)CC1,-4.26,1,0.0,d-Limonene
+Indan,c1ccc2c(c1)CCC2,-3.04,1,0.0,Indan
+p-t-Butylphenol,CC(C)(C)c1ccc(O)cc1,-2.41,1,0.0,p-t-Butylphenol
+Cyclopropyl-5-spirobarbituric acid,O=C1NC(=O)C2(CC2)C(=O)N1,-1.886,1,0.0,Cyclopropyl-5-spirobarbituric acid
+m-Chloroiodobenzene,Clc1cccc(I)c1,-3.55,1,0.0,m-Chloroiodobenzene
+1-Bromonapthalene,Brc1cccc2ccccc12,-4.35,1,0.0,1-Bromonapthalene
+trans-2-Pentene ,C/C=C/CC,-2.54,1,0.0,trans-2-Pentene 
+"2,6-Dimethylpyridine",Cc1cccc(C)n1,0.45,1,0.0,"2,6-Dimethylpyridine"
+Trichloroethylene,ClC=C(Cl)Cl,-1.96,1,0.0,Trichloroethylene
+1-Napthylamine,Nc1cccc2ccccc12,-1.92,1,0.0,1-Napthylamine
+m-Xylene ,Cc1cccc(C)c1,-2.82,1,0.0,m-Xylene 
+2-hydroxypteridine,Oc1ncc2nccnc2n1,-1.947,1,0.0,2-hydroxypteridine
+Methanol,CO,1.57,1,0.0,Methanol
+Amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,-2.5629999999999997,2,0.18999999999999995,Amobarbital|5-Ethyl-5-(3-methylbutyl)barbital
+2-Butanone,CCC(C)=O,0.52,1,0.0,2-Butanone
+5-fluorouracil,O=c1[nH]cc(F)c(=O)[nH]1,-1.077,1,0.0,5-fluorouracil
+tubercidin,Nc1ncnc2c1ccn2C1OC(CO)C(O)C1O,-1.95,1,0.0,tubercidin
+"1,3-Benzenediol",Oc1cccc(O)c1,0.81,1,0.0,"1,3-Benzenediol"
+1-Hexanol,CCCCCCO,-1.24,1,0.0,1-Hexanol
+1-Chloropentane,CCCCCCl,-2.73,1,0.0,1-Chloropentane
+"1,3-Butadiene",C=CC=C,-1.87,1,0.0,"1,3-Butadiene"
+Propyl acetate,CCCOC(C)=O,-0.72,1,0.0,Propyl acetate
+"5,6,7,8-tetrahydro-2-naphthol",Oc1ccc2c(c1)CCCC2,-1.99,1,0.0,"5,6,7,8-tetrahydro-2-naphthol"
+chloroacetamide,NC(=O)CCl,-0.02,1,0.0,chloroacetamide
+Iodofenphos,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,-6.62,1,0.0,Iodofenphos
+4-Chlorotoluene,Cc1ccc(Cl)cc1,-3.08,1,0.0,4-Chlorotoluene
+Metribuzin,CSc1nnc(C(C)(C)C)c(=O)n1N,-2.253,1,0.0,Metribuzin
+Tricresyl phosphate,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc2ccccc2C)cc1,-6.01,1,0.0,Tricresyl phosphate
+Caproaldehyde,CCCCCC=O,-1.3,1,0.0,Caproaldehyde
+Butamben,CCCCOC(=O)c1ccc(N)cc1,-3.082,1,0.0,Butamben
+RTI 3,Cc1ccc2c(c1)Oc1ncc(N)cc1C(=O)N2C,-3.043,1,0.0,RTI 3
+Nerol,CC(C)=CCC/C(C)=C\CO,-2.46,1,0.0,Nerol
+"2,4'-PCB",Clc1ccc(-c2ccccc2Cl)cc1,-5.28,1,0.0,"2,4'-PCB"
+3-Octanoyloxymethylphenytoin,CCCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-6.523,1,0.0,3-Octanoyloxymethylphenytoin
+Nitroethane,CC[N+](=O)[O-],-0.22,1,0.0,Nitroethane
+Ethalfluralin,C=C(C)CN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-6.124,1,0.0,Ethalfluralin
+"1,2,3,4-Tetrachlorobenzene",Clc1ccc(Cl)c(Cl)c1Cl,-4.57,1,0.0,"1,2,3,4-Tetrachlorobenzene"
+Meprobamate,CCCC(C)(COC(N)=O)COC(N)=O,-1.807,1,0.0,Meprobamate
+pregnenolone,CC(=O)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C,-4.65,1,0.0,pregnenolone
+Iodomethane,CI,-1.0,1,0.0,Iodomethane
+cycloheximide,CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,-1.13,1,0.0,cycloheximide
+3-Heptanoyloxymethylphenytoin,CCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-6.301,1,0.0,3-Heptanoyloxymethylphenytoin
+isophorone,CC1=CC(=O)CC(C)(C)C1,-1.06,1,0.0,isophorone
+Butabarbital,CCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,1,0.0,Butabarbital
+5-Nonanone,CCCCC(=O)CCCC,-2.58,1,0.0,5-Nonanone
+Glutethimide,CCC1(c2ccccc2)CCC(=O)NC1=O,-2.337,1,0.0,Glutethimide
+3-Methylpentane,CCC(C)CC,-3.68,1,0.0,3-Methylpentane
+Etofenprox,CCOc1ccc(C(C)(C)COCc2cccc(Oc3ccccc3)c2)cc1,-8.6,1,0.0,Etofenprox
+Methaqualone,Cc1ccccc1-n1c(C)nc2ccccc2c1=O,-2.925,1,0.0,Methaqualone
+Chloroacetonitrile,N#CCCl,-0.092,1,0.0,Chloroacetonitrile
+Trichloronate,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,-5.752000000000001,1,0.0,Trichloronate
+Ethisterone,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-5.66,1,0.0,Ethisterone
+Pyridazine,c1ccnnc1,1.1,1,0.0,Pyridazine
+"1,2,3,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)c(Cl)c1,-4.63,1,0.0,"1,2,3,5-Tetrachlorobenzene"
+Diosgenin,CC1COC2CC3(C)C(CC4C5C=C6CC(O)CCC6(C)CC5CCC43C)OC2C1,-7.32,1,0.0,Diosgenin
+o-Aminophenol,Nc1ccccc1O,-0.72,1,0.0,o-Aminophenol
+Ethyl nonanoate,CCCCCCCCC(=O)OCC,-3.8,1,0.0,Ethyl nonanoate
+metalaxyl,COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,-1.601,1,0.0,metalaxyl
+Propoxur,CNC(=O)Oc1ccccc1OC(C)C,-2.05,1,0.0,Propoxur
+2-Chlorobutane,CCC(C)Cl,-1.96,1,0.0,2-Chlorobutane
+2-Napthol,Oc1ccc2ccccc2c1,-2.28,1,0.0,2-Napthol
+Oxadiazon,CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,-5.696000000000001,1,0.0,Oxadiazon
+1-Hexyne ,C#CCCCC,-2.36,1,0.0,1-Hexyne 
+1-Nonyne ,C#CCCCCCCC,-4.24,1,0.0,1-Nonyne 
+2-Chlorotoluene,Cc1ccccc1Cl,-3.52,1,0.0,2-Chlorotoluene
+Diisopropyl ether ,CC(C)OC(C)C,-1.1,1,0.0,Diisopropyl ether 
+Dapsone,Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1,-3.094,1,0.0,Dapsone
+Methyl hydrazine,CNN,1.34,1,0.0,Methyl hydrazine
+Propyne,C#CC,-0.41,1,0.0,Propyne
+Phoxim,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,-4.862,1,0.0,Phoxim
+Propetamphos,CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,-3.408,1,0.0,Propetamphos
+Acrolein,C=CC=O,0.57,1,0.0,Acrolein
+Hypoxanthine,O=c1[nH]cnc2nc[nH]c12,-2.296,1,0.0,Hypoxanthine
+6-hydroxyquinoline,Oc1ccc2ncccc2c1,-2.16,1,0.0,6-hydroxyquinoline
+Fluorobenzene,Fc1ccccc1,-1.8,1,0.0,Fluorobenzene
+1-Chloropropane,CCCCl,-1.47,1,0.0,1-Chloropropane
+Ethyl acetate,CCOC(C)=O,-0.04,1,0.0,Ethyl acetate
+"2,2-Dimethylpentane",CCCC(C)(C)C,-4.36,1,0.0,"2,2-Dimethylpentane"
+Pentamethylbenzene,Cc1cc(C)c(C)c(C)c1C,-4.0,1,0.0,Pentamethylbenzene
+eucalyptol,CC12CCC(CC1)C(C)(C)O2,-1.69,2,0.10000000000000009,"eucalyptol|1,8-Cineole"
+dibutyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,-3.896,1,0.0,dibutyl sebacate
+"4,4'-PCB",Clc1ccc(-c2ccc(Cl)cc2)cc1,-6.56,1,0.0,"4,4'-PCB"
+"2,3-Dimethylpyridine",Cc1cccnc1C,0.38,1,0.0,"2,3-Dimethylpyridine"
+Carvone,C=C(C)C1CC=C(C)C(=O)C1,-2.06,1,0.0,Carvone
+Carbophenthion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,-5.736000000000001,1,0.0,Carbophenthion
+"Etoposide (148-167,25mg/ml)",COc1cc(C2c3cc4c(cc3C(OC3OC5COC(C)OC5C(O)C3O)C3COC(=O)C23)OCO4)cc(OC)c1O,-3.571,1,0.0,"Etoposide (148-167,25mg/ml)"
+Perylene,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,-8.804,1,0.0,Perylene
+"2,4-Dinitrotoluene",Cc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],-2.82,1,0.0,"2,4-Dinitrotoluene"
+2-bromonaphthalene,Brc1ccc2ccccc2c1,-4.4,2,0.0,2-bromonaphthalene|2-Bromonapthalene
+Formetanate,CNC(=O)Oc1cccc(N=CN(C)C)c1,-2.34,1,0.0,Formetanate
+6-methoxypteridine,COc1cnc2ncncc2n1,-1.139,1,0.0,6-methoxypteridine
+nevirapine,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,-3.19,1,0.0,nevirapine
+Isazofos,CCOP(=S)(OCC)Oc1nc(Cl)n(C(C)C)n1,-3.658,1,0.0,Isazofos
+"2-Methyl-1,3-Butadiene ",C=CC(=C)C,-2.03,1,0.0,"2-Methyl-1,3-Butadiene "
+linalool,C=CC(C)(O)CCC=C(C)C,-1.99,1,0.0,linalool
+Fenthion,COP(=S)(OC)Oc1ccc(SC)c(C)c1,-4.57,1,0.0,Fenthion
+Cyclohexanol ,OC1CCCCC1,-0.44,1,0.0,Cyclohexanol 
+5-Allyl-5-methylbarbital,C=CCC1(C)C(=O)NC(=O)NC1=O,-1.16,1,0.0,5-Allyl-5-methylbarbital
+Epiandrosterone,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,-4.281000000000001,2,0.242,Epiandrosterone|Androsterone
+mannitol,OCC(O)C(O)C(O)C(O)CO,0.5750000000000001,2,1.03,mannitol|Sorbitol
+4-Methylbiphenyl,Cc1ccc(-c2ccccc2)cc1,-4.62,1,0.0,4-Methylbiphenyl
+Atrazine,CCNc1nc(Cl)nc(NC(C)C)n1,-3.85,1,0.0,Atrazine
+Phenylthiourea,NC(=S)Nc1ccccc1,-1.77,1,0.0,Phenylthiourea
+4-Heptanone,CCCC(=O)CCC,-1.3,1,0.0,4-Heptanone
+"3,3-Dimethyl-2-butanone",CC(=O)C(C)(C)C,-0.72,1,0.0,"3,3-Dimethyl-2-butanone"
+4-Chlorophenol ,Oc1ccc(Cl)cc1,-0.7,1,0.0,4-Chlorophenol 
+Cyclohexanone,O=C1CCCCC1,-0.6,1,0.0,Cyclohexanone
+m-Methylaniline,Cc1cccc(N)c1,-0.85,1,0.0,m-Methylaniline
+Trichloroacetonitrile,N#CC(Cl)(Cl)Cl,-2.168,1,0.0,Trichloroacetonitrile
+norflurazon,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl,-4.046,1,0.0,norflurazon
+2-Decanone,CCCCCCCCC(C)=O,-3.3,1,0.0,2-Decanone
+Ipazine,CCN(CC)c1nc(Cl)nc(NC(C)C)n1,-3.785,1,0.0,Ipazine
+Benzocaine,CCOC(=O)c1ccc(N)cc1,-2.616,1,0.0,Benzocaine
+"1,2,4-Trichlorobenzene",Clc1ccc(Cl)c(Cl)c1,-3.59,1,0.0,"1,2,4-Trichlorobenzene"
+Triazolam,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1Cl)=NC2,-4.09,1,0.0,Triazolam
+"1,2-Benzenediol",Oc1ccccc1O,0.62,1,0.0,"1,2-Benzenediol"
+Reverse Transcriptase inhibitor 1,CCN1c2ncccc2C(=O)N(C)c2cccnc21,-2.62,1,0.0,Reverse Transcriptase inhibitor 1
+Dimethyl sulfide,CSC,-0.45,1,0.0,Dimethyl sulfide
+2-Bromotoluene,Cc1ccccc1Br,-2.23,1,0.0,2-Bromotoluene
+O-Ethyl carbamate,CCOC(N)=O,0.85,1,0.0,O-Ethyl carbamate
+megestrol acetate,CC(=O)OC1(C(C)=O)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.35,1,0.0,megestrol acetate
+"2,4-Dimethyl-3-pentanol",CC(C)C(O)C(C)C,-1.22,1,0.0,"2,4-Dimethyl-3-pentanol"
+Napthalene,c1ccc2ccccc2c1,-3.6,1,0.0,Napthalene
+N-Ethylaniline,CCNc1ccccc1,-1.7,1,0.0,N-Ethylaniline
+Phenytoin,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,-4.097,1,0.0,Phenytoin
+"7,12-Dimethylbenz(a)anthracene",Cc1c2ccccc2c(C)c2c1ccc1ccccc12,-7.02,1,0.0,"7,12-Dimethylbenz(a)anthracene"
+Dialifor,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,-6.34,2,0.0,Dialifor|Dialifos
+Methoxychlor,COc1ccc(C(c2ccc(OC)cc2)C(Cl)(Cl)Cl)cc1,-6.89,1,0.0,Methoxychlor
+TEFLUBENZURON,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(F)c(Cl)c1F,-7.28,1,0.0,TEFLUBENZURON
+3-Pentanoyloxymethylphenytoin,CCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.678,1,0.0,3-Pentanoyloxymethylphenytoin
+Monuron,CN(C)C(=O)Nc1ccc(Cl)cc1,-2.89,1,0.0,Monuron
+Flutriafol,OC(Cn1cncn1)(c1ccc(F)cc1)c1ccccc1F,-3.37,1,0.0,Flutriafol
+triamcinolone diacetate,CC(=O)OCC(=O)C1(O)C(OC(C)=O)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.13,1,0.0,triamcinolone diacetate
+1-Bromobutane,CCCCBr,-2.37,1,0.0,1-Bromobutane
+"1,2,4,5-Tetrabromobenzene",Brc1cc(Br)c(Br)cc1Br,-6.98,1,0.0,"1,2,4,5-Tetrabromobenzene"
+4-Methyl-2-pentanone,CC(=O)CC(C)C,-0.74,1,0.0,4-Methyl-2-pentanone
+cycloate,CCSC(=O)N(CC)C1CCCCC1,-3.4,1,0.0,cycloate
+4-Chloroanisole,COc1ccc(Cl)cc1,-2.78,1,0.0,4-Chloroanisole
+Deltamethrin,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.402000000000001,1,0.0,Deltamethrin
+Talbutal,C=CCC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.016,1,0.0,Talbutal
+Fenitrothion,COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(C)c1,-4.04,1,0.0,Fenitrothion
+1-Iodonapthalene,Ic1cccc2ccccc12,-4.55,1,0.0,1-Iodonapthalene
+Ethanethiol,CCS,-0.6,1,0.0,Ethanethiol
+"1,1,2-Trichloroethane",ClCC(Cl)Cl,-1.48,1,0.0,"1,1,2-Trichloroethane"
+Pyrolan,Cc1cc(OC(=O)N(C)C)n(-c2ccccc2)n1,-2.09,1,0.0,Pyrolan
+o-Hydroxybenzamide,NC(=O)c1ccccc1O,-1.82,1,0.0,o-Hydroxybenzamide
+o-Nitrotoluene,Cc1ccccc1[N+](=O)[O-],-2.33,1,0.0,o-Nitrotoluene
+"5,5-Diisopropylbarbital",CC(C)C1(C(C)C)C(=O)NC(=O)NC1=O,-2.766,1,0.0,"5,5-Diisopropylbarbital"
+2-Ethyltoluene,CCc1ccccc1C,-3.21,1,0.0,2-Ethyltoluene
+1-Chloroheptane,CCCCCCCCl,-4.0,1,0.0,1-Chloroheptane
+Barbital,CCC1(CC)C(=O)NC(=O)NC1=O,-2.4,1,0.0,Barbital
+Bibenzyl ,c1ccc(CCc2ccccc2)cc1,-4.62,1,0.0,Bibenzyl 
+"1,1,2,2-Tetrachloroethane",ClC(Cl)C(Cl)Cl,-1.74,1,0.0,"1,1,2,2-Tetrachloroethane"
+RTI 23,CCN1c2cc(OC)cc(C)c2NC(=O)c2cccnc21,-5.153,1,0.0,RTI 23
+2-Methylphenanthrene,Cc1ccc2c(ccc3ccccc32)c1,-5.84,1,0.0,2-Methylphenanthrene
+dibutylphthalate,CCCCOC(=O)c1ccccc1C(=O)OCCCC,-4.4,1,0.0,dibutylphthalate
+tetrachloroguaiacol,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,-4.02,1,0.0,tetrachloroguaiacol
+Dimecron,CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC,0.523,1,0.0,Dimecron
+Equilin,CC12CCC3C(=CCc4cc(O)ccc43)C1CCC2=O,-5.282,1,0.0,Equilin
+Chlorimuron-ethyl (ph 7),CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c1nc(Cl)cc(OC)n1,-4.5760000000000005,1,0.0,Chlorimuron-ethyl (ph 7)
+p-Nitroanisole,COc1ccc([N+](=O)[O-])cc1,-2.41,1,0.0,p-Nitroanisole
+1-Chlorohexane,CCCCCCCl,-3.12,1,0.0,1-Chlorohexane
+"2,2',3,3',4,4',5,5'-PCB",Clc1cc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c(Cl)c1Cl,-9.16,1,0.0,"2,2',3,3',4,4',5,5'-PCB"
+Raffinose,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,-0.41,1,0.0,Raffinose
+hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,-8.334,1,0.0,hexacosane
+RTI 5,CCN1c2ccccc2N(C)C(=O)c2cccnc21,-3.324,1,0.0,RTI 5
+"1,1-Dichloroethane",CC(Cl)Cl,-1.29,1,0.0,"1,1-Dichloroethane"
+Sulfanilamide,Nc1ccc(S(N)(=O)=O)cc1,-1.34,1,0.0,Sulfanilamide
+Isopropalin,CCCN(CCC)c1c([N+](=O)[O-])cc(C(C)C)cc1[N+](=O)[O-],-6.49,1,0.0,Isopropalin
+Lindane,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,-4.64,1,0.0,Lindane
+Isofenphos,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,-4.194,1,0.0,Isofenphos
+"1,2,3-Trichlorobenzene",Clc1cccc(Cl)c1Cl,-4.0,1,0.0,"1,2,3-Trichlorobenzene"
+Tetrachloromethane,ClC(Cl)(Cl)Cl,-2.31,1,0.0,Tetrachloromethane
+"3,4-Dichloronitrobenzene",O=[N+]([O-])c1ccc(Cl)c(Cl)c1,-3.2,1,0.0,"3,4-Dichloronitrobenzene"
+Cyclooctanol,OC1CCCCCCC1,-1.29,1,0.0,Cyclooctanol
+17a-Methyltestosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C1CCC2(C)O,-3.999,1,0.0,17a-Methyltestosterone
+Dulcin,CCOc1ccc(NC(N)=O)cc1,-2.17,1,0.0,Dulcin
+"trans-1,4-Dimethylcyclohexane",CC1CCC(C)CC1,-4.47,1,0.0,"trans-1,4-Dimethylcyclohexane"
+"1,7-phenantroline",c1cnc2c(c1)ccc1ncccc12,-2.68,1,0.0,"1,7-phenantroline"
+Methyl t-butyl ether ,COC(C)(C)C,-0.24,1,0.0,Methyl t-butyl ether 
+Anethole,CC=Cc1ccc(OC)cc1,-3.13,1,0.0,Anethole
+1-Hexadecanol,CCCCCCCCCCCCCCCCO,-7.0,1,0.0,1-Hexadecanol
+uracil,O=c1cc[nH]c(=O)[nH]1,-1.4880000000000002,1,0.0,uracil
+adenine,Nc1ncnc2nc[nH]c12,-2.12,1,0.0,adenine
+"2,2',3,4,5-PCB",Clc1cc(Cl)c(-c2cccc(Cl)c2Cl)cc1Cl,-7.21,1,0.0,"2,2',3,4,5-PCB"
+Ancymidol,COc1ccc(C(O)(c2cncnc2)C2CC2)cc1,-2.596,1,0.0,Ancymidol
+Benzo(b)fluoranthene,c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,-8.23,1,0.0,Benzo(b)fluoranthene
+Carbanilide,O=C(Nc1ccccc1)Nc1ccccc1,-3.15,1,0.0,Carbanilide
+phenobarbital,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.322,2,0.0,phenobarbital|5-Ethyl-5-phenylbarbital
+"2',3,4-PCB",Clc1ccc(-c2cccc(Cl)c2Cl)cc1,-6.29,1,0.0,"2',3,4-PCB"
+Isoproturon,CC(C)c1ccc(NC(=O)N(C)C)cc1,-3.536,1,0.0,Isoproturon
+Azintamide,CCN(CC)C(=O)CSc1ccc(Cl)nn1,-1.716,1,0.0,Azintamide
+"2,2-Dimethyl-1-butanol",CCC(C)(C)CO,-1.04,1,0.0,"2,2-Dimethyl-1-butanol"
+Ethyl pentanoate,CCCOC(=O)CCC,-1.75,1,0.0,Ethyl pentanoate
+"2,4,6-Trinitrotoluene",Cc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-3.22,1,0.0,"2,4,6-Trinitrotoluene"
+Bensulide,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,-4.2,1,0.0,Bensulide
+Cycloheptane,C1CCCCCC1,-3.51,1,0.0,Cycloheptane
+Propyl formate,CCCOC=O,-0.49,1,0.0,Propyl formate
+2-Isopropyltoluene,Cc1ccccc1C(C)C,-3.76,1,0.0,2-Isopropyltoluene
+m-Chloroaniline,Nc1cccc(Cl)c1,-1.37,1,0.0,m-Chloroaniline
+"2,4-Dimethylpentane",CC(C)CC(C)C,-4.26,1,0.0,"2,4-Dimethylpentane"
+Dibenzofurane,c1ccc2c(c1)oc1ccccc12,-4.6,1,0.0,Dibenzofurane
+ethofumesate,CCOC1Oc2ccc(OS(C)(=O)=O)cc2C1(C)C,-3.42,1,0.0,ethofumesate
+Fluometuron,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1,-3.43,1,0.0,Fluometuron
+Acridine,c1ccc2nc3ccccc3cc2c1,-3.67,1,0.0,Acridine
+Cortisone,CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO,-3.11,1,0.0,Cortisone
+glucose,OCC1OC(O)C(O)C(O)C1O,0.74,1,0.0,glucose
+3-Methylphenol,Cc1cccc(O)c1,-0.68,1,0.0,3-Methylphenol
+Indapamide,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,-3.5860000000000003,1,0.0,Indapamide
+Lovastatin,CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21,-6.005,1,0.0,Lovastatin
+"1,4-Dinitrobenzene",O=[N+]([O-])c1ccc([N+](=O)[O-])cc1,-3.39,1,0.0,"1,4-Dinitrobenzene"
+Reposal,CCC1(C2=CCC3CCC2C3)C(=O)NC(=O)NC1=O,-2.696,1,0.0,Reposal
+Ethyl decanoate,CCCCCCCCCC(=O)OCC,-4.1,1,0.0,Ethyl decanoate
+Fenuron,CN(C)C(=O)Nc1ccccc1,-1.6,1,0.0,Fenuron
+Ethyl propyl ether,CCCOCC,-0.66,1,0.0,Ethyl propyl ether
+2-Propanol,CC(C)O,0.43,1,0.0,2-Propanol
+2-Methylnapthalene,Cc1ccc2ccccc2c1,-3.77,1,0.0,2-Methylnapthalene
+Chlorodibromethane,ClC(Br)Br,-1.9,1,0.0,Chlorodibromethane
+Hexestrol,CCC(c1ccc(O)cc1)C(CC)c1ccc(O)cc1,-4.43,1,0.0,Hexestrol
+Malathion,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,-3.37,1,0.0,Malathion
+Benzylchloride,ClCc1ccccc1,-2.39,1,0.0,Benzylchloride
+t-Crotonaldehyde,C/C=C/C=O,0.32,1,0.0,t-Crotonaldehyde
+Chlorbromuron,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,-3.924,1,0.0,Chlorbromuron
+"9,10-Dimethylanthracene",Cc1c2ccccc2c(C)c2ccccc12,-6.57,1,0.0,"9,10-Dimethylanthracene"
+Methyl hexanoate,CCCCCC(=O)OC,-1.87,1,0.0,Methyl hexanoate
+Dimefuron,CN(C)C(=O)Nc1ccc(-n2nc(C(C)(C)C)oc2=O)c(Cl)c1,-4.328,1,0.0,Dimefuron
+p-Fluoroacetanilide,CC(=O)Nc1ccc(F)cc1,-1.78,1,0.0,p-Fluoroacetanilide
+alachlor,CCc1cccc(CC)c1N(COC)C(=O)CCl,-3.26,1,0.0,alachlor
+Cyclohexene,C1=CCCCC1,-2.59,1,0.0,Cyclohexene
+Hydrocortisone ,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,-3.09,1,0.0,Hydrocortisone 
+Pyrimidine,c1cncnc1,1.1,1,0.0,Pyrimidine
+p-Chloronitrobenzene,O=[N+]([O-])c1ccc(Cl)cc1,-2.92,1,0.0,p-Chloronitrobenzene
+Methyl propionate,CCC(=O)OC,-0.14,1,0.0,Methyl propionate
+o-Chloronitrobenzene,O=[N+]([O-])c1ccccc1Cl,-2.55,1,0.0,o-Chloronitrobenzene
+Neburon,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-4.77,1,0.0,Neburon
+Buthidazole,CN1CC(O)N(c2nnc(C(C)(C)C)s2)C1=O,-1.877,1,0.0,Buthidazole
+Nitrobenzene,O=[N+]([O-])c1ccccc1,-1.8,1,0.0,Nitrobenzene
+Iodobenzene,Ic1ccccc1,-3.01,1,0.0,Iodobenzene
+Metolazone,Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C,-3.78,1,0.0,Metolazone
+Methocarbamol,COc1ccccc1OCC(O)COC(N)=O,-0.985,1,0.0,Methocarbamol
+butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,-4.19,1,0.0,butachlor
+"2,3-Dichlorophenol",Oc1cccc(Cl)c1Cl,-1.3,1,0.0,"2,3-Dichlorophenol"
+Propyl butyrate,CCCC(=O)OC,-1.92,1,0.0,Propyl butyrate
+Propanil,CCC(=O)Nc1ccc(Cl)c(Cl)c1,-3.0,1,0.0,Propanil
+Triamterene,Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1,-2.404,1,0.0,Triamterene
+Ethyl hexanoate,CCCCCC(=O)OCC,-2.35,1,0.0,Ethyl hexanoate
+chloralose,OCC(O)C1OC2OC(C(Cl)(Cl)Cl)OC2C1O,-1.84,1,0.0,chloralose
+Amitraz,Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1,-5.47,1,0.0,Amitraz
+Prometon,COc1nc(NC(C)C)nc(NC(C)C)n1,-2.478,1,0.0,Prometon
+1-Octene ,C=CCCCCCC,-4.44,1,0.0,1-Octene 
+p-Methylaniline ,Cc1ccc(N)cc1,-1.21,1,0.0,p-Methylaniline 
+aminothiazole,Nc1nccs1,-0.36,1,0.0,aminothiazole
+Metolcarb,CNC(=O)Oc1ccccc1,-1.803,1,0.0,Metolcarb
+3-Hexanol,CCCC(O)CC,-0.8,1,0.0,3-Hexanol
+9-anthrol,Oc1c2ccccc2cc2ccccc12,-4.73,1,0.0,9-anthrol
+2-Methylanthracene,Cc1ccc2cc3ccccc3cc2c1,-6.96,1,0.0,2-Methylanthracene
+"1,2,3-Trimethylbenzene ",Cc1cccc(C)c1C,-3.2,1,0.0,"1,2,3-Trimethylbenzene "
+Aminocarb,CNC(=O)Oc1ccc(N(C)C)c(C)c1,-2.36,1,0.0,Aminocarb
+2-Nonanol,CCCCCCCC(C)O,-2.74,1,0.0,2-Nonanol
+Methyldymron,CN(C(=O)NC(C)(C)c1ccccc1)c1ccccc1,-3.35,1,0.0,Methyldymron
+3-Hexanone,CCCC(=O)CC,-0.83,1,0.0,3-Hexanone
+bromoxynil,N#Cc1cc(Br)c(O)c(Br)c1,-3.33,1,0.0,bromoxynil
+"3,4-PCB",Clc1ccc(-c2ccccc2)cc1Cl,-6.39,1,0.0,"3,4-PCB"
+Mefenacet,CN(C(=O)COc1nc2ccccc2s1)c1ccccc1,-4.873,1,0.0,Mefenacet
+5-hydroxyquinoline,Oc1cccc2ncccc12,-2.54,1,0.0,5-hydroxyquinoline
+Carboxin,CC1=C(C(=O)Nc2ccccc2)SCCO1,-3.14,1,0.0,Carboxin
+Ethoxyzolamide,CCOc1ccc2nc(S(N)(=O)=O)sc2c1,-3.81,1,0.0,Ethoxyzolamide
+Pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-4.28,1,0.0,Pentachlorophenol
+Bromochloromethane,ClCBr,-0.89,1,0.0,Bromochloromethane
+metharbital,CCC1(CC)C(=O)NC(=O)N(C)C1=O,-2.23,1,0.0,metharbital
+deoxycorticosterone acetate,CC(=O)OCC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-4.63,1,0.0,deoxycorticosterone acetate
+benzylurea,NC(=O)NCc1ccccc1,-0.95,1,0.0,benzylurea
+Chlortoluron,Cc1ccc(NC(=O)N(C)C)cc1Cl,-3.483,1,0.0,Chlortoluron
+Linuron,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.592,1,0.0,Linuron
+Cycloheptanol,OC1CCCCCC1,-0.88,1,0.0,Cycloheptanol
+Thiamphenicol,CS(=O)(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,-2.154,1,0.0,Thiamphenicol
+thiopental,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,-3.36,1,0.0,thiopental
+acetazolamide,CC(=O)Nc1nnc(S(N)(=O)=O)s1,-2.36,1,0.0,acetazolamide
+p-Nitrophenol,O=[N+]([O-])c1ccc(O)cc1,-0.74,1,0.0,p-Nitrophenol
+Aldrin,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,-6.307,1,0.0,Aldrin
+Tetrahydrofurane ,C1CCOC1,0.49,1,0.0,Tetrahydrofurane 
+o-Nitroaniline,Nc1ccccc1[N+](=O)[O-],-1.96,1,0.0,o-Nitroaniline
+"2,2',3,3'-PCB",Clc1cccc(-c2cccc(Cl)c2Cl)c1Cl,-7.28,1,0.0,"2,2',3,3'-PCB"
+phenylbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.81,1,0.0,phenylbutazone
+"2,6-Dinitrotoluene",Cc1c([N+](=O)[O-])cccc1[N+](=O)[O-],-3.0,1,0.0,"2,6-Dinitrotoluene"
+Progesterone,CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-4.42,1,0.0,Progesterone
+Chlorazine,CCN(CC)c1nc(Cl)nc(N(CC)CC)n1,-4.4110000000000005,1,0.0,Chlorazine
+captafol,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,-5.4,1,0.0,captafol
+"1,2,4-tribromobenzene",Brc1ccc(Br)c(Br)c1,-4.5,1,0.0,"1,2,4-tribromobenzene"
+Oxazepam,O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O,-3.952,1,0.0,Oxazepam
+Secobarbital,C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O,-2.356,1,0.0,Secobarbital
+Carvacrol,Cc1ccc(C(C)C)cc1O,-2.08,1,0.0,Carvacrol
+rhodanine,O=C1CSC(=S)N1,-1.77,1,0.0,rhodanine
+Morin,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,-3.083,1,0.0,Morin
+Kepone,O=C1C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,-5.259,1,0.0,Kepone
+Disulfiram,CCN(CC)C(=S)SSC(=S)N(CC)CC,-4.86,1,0.0,Disulfiram
+Cyclohexane,C1CCCCC1,-3.1,1,0.0,Cyclohexane
+Dienochlor,ClC1=C(Cl)C(Cl)(C2(Cl)C(Cl)=C(Cl)C(Cl)=C2Cl)C(Cl)=C1Cl,-7.278,1,0.0,Dienochlor
+chlordimeform,Cc1cc(Cl)ccc1N=CN(C)C,-2.86,1,0.0,chlordimeform
+Equilenin,CC12CCc3c(ccc4cc(O)ccc34)C1CCC2=O,-5.24,1,0.0,Equilenin
+1-Octanol,CCCCCCCCO,-2.39,1,0.0,1-Octanol
+Diethyl sulfide,CCSCC,-1.34,1,0.0,Diethyl sulfide
+"1,2-Dichloroethane",ClCCCl,-1.06,1,0.0,"1,2-Dichloroethane"
+2-Chloro-2-methylbutane,CCC(C)(C)Cl,-2.51,1,0.0,2-Chloro-2-methylbutane
+1-Chloro-2-bromoethane,ClCCBr,-1.32,1,0.0,1-Chloro-2-bromoethane
+p-Nitroaniline,Nc1ccc([N+](=O)[O-])cc1,-2.37,1,0.0,p-Nitroaniline
+Lactose,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,-0.244,1,0.0,Lactose
+RTI 2,CCN1C(=O)c2cccnc2N(CC)c2ncccc21,-2.86,1,0.0,RTI 2
+Chlorobenzene,Clc1ccccc1,-2.38,1,0.0,Chlorobenzene
+1-Nonene ,C=CCCCCCCC,-5.05,1,0.0,1-Nonene 
+p-Bromoiodobenzene,Brc1ccc(I)cc1,-4.56,1,0.0,p-Bromoiodobenzene
+3-Methyl-3-pentanol,CCC(C)(O)CC,-0.36,1,0.0,3-Methyl-3-pentanol
+Pentylbenzene,CCCCCc1ccccc1,-4.64,1,0.0,Pentylbenzene
+allantoin,NC(=O)NC1NC(=O)NC1=O,-1.6,1,0.0,allantoin
+Glafenine,O=C(OCC(O)CO)c1ccccc1Nc1ccnc2cc(Cl)ccc12,-4.571000000000001,1,0.0,Glafenine
+DDD,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,-7.2,2,0.0,"DDD|P,P'-DDD"
+testosterone acetate,CC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-5.184,1,0.0,testosterone acetate
+1-Chloronapthalene,Clc1cccc2ccccc12,-3.93,1,0.0,1-Chloronapthalene
+RTI 19,CCN1c2ccccc2C(=O)N(C)c2ccccc21,-4.749,1,0.0,RTI 19
+2-Hexanol,CCCCC(C)O,-0.89,1,0.0,2-Hexanol
+Propylcyclopentane,CCCC1CCCC1,-4.74,1,0.0,Propylcyclopentane
+Etomidate,CCOC(=O)c1cncn1C(C)c1ccccc1,-4.735,1,0.0,Etomidate
+"3,4-Dichlorophenol",Oc1ccc(Cl)c(Cl)c1,-1.25,1,0.0,"3,4-Dichlorophenol"
+Cypermethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.017000000000001,1,0.0,Cypermethrin
+Benzoxazole,c1ccc2ocnc2c1,-1.16,1,0.0,Benzoxazole
+1-Pentanol,CCCCCO,-0.6,1,0.0,1-Pentanol
+"N,N-Diethylaniline",CCN(CC)c1ccccc1,-3.03,1,0.0,"N,N-Diethylaniline"
+"1,3-Difluorobenzene",Fc1cccc(F)c1,-2.0,1,0.0,"1,3-Difluorobenzene"
+3-chloropropionitrile,N#CCCCl,-0.29,1,0.0,3-chloropropionitrile
+t-Pentylbenzene,CC(C)(C)Cc1ccccc1,-4.15,1,0.0,t-Pentylbenzene
+o-Chloroiodobenzene,Clc1ccccc1I,-3.54,1,0.0,o-Chloroiodobenzene
+Benzotriazole,c1ccc2[nH]nnc2c1,-0.78,1,0.0,Benzotriazole
+Carbofuran,CNC(=O)Oc1cccc2c1OC(C)(C)C2,-2.8,1,0.0,Carbofuran
+"2,6-Dimethylphenol",Cc1cccc(C)c1O,-1.29,1,0.0,"2,6-Dimethylphenol"
+3-Methyl-2-butanol,CC(C)C(C)O,-0.18,1,0.0,3-Methyl-2-butanol
+benzhydrol,OC(c1ccccc1)c1ccccc1,-2.55,1,0.0,benzhydrol
+Methyl decanoate,CCCCCCCCCC(=O)OC,-4.69,1,0.0,Methyl decanoate
+Dicapthon,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1Cl,-4.31,1,0.0,Dicapthon
+1-Bromo-2-methylpropane,CC(C)CBr,-2.43,1,0.0,1-Bromo-2-methylpropane
+Iodoethane,CCI,-1.6,1,0.0,Iodoethane
+Pirimicarb,Cc1nc(N(C)C)nc(OC(=O)N(C)C)c1C,-1.95,1,0.0,Pirimicarb
+1-Bromohexane,CCCCCCBr,-3.81,1,0.0,1-Bromohexane
+2-Methylpentane,CCCC(C)C,-3.74,1,0.0,2-Methylpentane
+Tetrafluthrin,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,-7.321000000000001,1,0.0,Tetrafluthrin
+Metolachlor,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC,-2.73,1,0.0,Metolachlor
+nifuroxime,O=[N+]([O-])c1ccc(C=NO)o1,-2.19,1,0.0,nifuroxime
+Fluvalinate,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.003,1,0.0,Fluvalinate
+Amitrole,Nc1nc[nH]n1,0.522,1,0.0,Amitrole
+Tribromomethane,BrC(Br)Br,-1.91,1,0.0,Tribromomethane
+Trichlorfon,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,-0.22,1,0.0,Trichlorfon
+Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,-5.233,1,0.0,Phosalone
+Phenylmethanol,OCc1ccccc1,-0.4,1,0.0,Phenylmethanol
+Coumatetralyl,O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21,-2.84,1,0.0,Coumatetralyl
+4-Bromophenol,Oc1ccc(Br)cc1,-1.09,1,0.0,4-Bromophenol
+2-Bromopropane,CC(C)Br,-1.59,1,0.0,2-Bromopropane
+"2,2,4-Trimethylpentane",CC(C)CC(C)(C)C,-4.74,1,0.0,"2,2,4-Trimethylpentane"
+"1,3,5-Trinitrobenzene",O=[N+]([O-])c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,-2.89,1,0.0,"1,3,5-Trinitrobenzene"
+Nimetazepam,CN1C(=O)CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc21,-3.796,1,0.0,Nimetazepam
+Propane,CCC,-1.94,1,0.0,Propane
+Minoxidil,Nc1cc(N2CCCCC2)nc(N)[n+]1[O-],-1.989,1,0.0,Minoxidil
+1-aminoacridine,Nc1cccc2nc3ccccc3cc12,-4.22,1,0.0,1-aminoacridine
+Benzo(k)fluoranthene,c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,-8.49,1,0.0,Benzo(k)fluoranthene
+Dicofol,OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,-5.666,1,0.0,Dicofol
+Acenapthene,c1cc2c3c(cccc3c1)CC2,-4.63,1,0.0,Acenapthene
+"1,4-Dibromobenzene",Brc1ccc(Br)cc1,-4.07,1,0.0,"1,4-Dibromobenzene"
+Methazole,Cn1c(=O)on(-c2ccc(Cl)c(Cl)c2)c1=O,-2.82,1,0.0,Methazole
+p-Phenylphenol,Oc1ccc(-c2ccccc2)cc1,-3.48,1,0.0,p-Phenylphenol
+pyracarbolid,CC1=C(C(=O)Nc2ccccc2)CCCO1,-2.56,1,0.0,pyracarbolid
+Ethyl vinyl ether,C=COCC,-0.85,1,0.0,Ethyl vinyl ether
+1-Butyne,C#CCC,-1.24,1,0.0,1-Butyne
+4-methoxypteridine,COc1ncnc2nccnc12,-1.11,1,0.0,4-methoxypteridine
+3-Methyl-3-heptanol,CCCCC(C)(O)CC,-1.6,1,0.0,3-Methyl-3-heptanol
+"1,4-Dichlorobenzene",Clc1ccc(Cl)cc1,-3.27,1,0.0,"1,4-Dichlorobenzene"
+3-Ethanoyloxymethylphenytoin,CC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.47,1,0.0,3-Ethanoyloxymethylphenytoin
+"Sparsomycin (3,8mg/ml)",CSCS(=O)CC(CO)NC(=O)C=Cc1c(C)[nH]c(=O)[nH]c1=O,-1.981,1,0.0,"Sparsomycin (3,8mg/ml)"
+3-methylindole,Cc1c[nH]c2ccccc12,-2.42,1,0.0,3-methylindole
+2-methoxypteridine,COc1ncc2nccnc2n1,-1.11,1,0.0,2-methoxypteridine
+Dioxacarb,CNC(=O)Oc1ccccc1C1OCCO1,-1.57,1,0.0,Dioxacarb
+isocarbamid,CC(C)CNC(=O)N1CCNC1=O,-2.15,1,0.0,isocarbamid
+Acetonitrile,CC#N,0.26,1,0.0,Acetonitrile
+Fenoxycarb,CCOC(=O)NCCOc1ccc(Oc2ccccc2)cc1,-4.7,1,0.0,Fenoxycarb
+acetyl sulfisoxazole,CC(=O)N(c1onc(C)c1C)S(=O)c1ccc(N)cc1,-3.59,1,0.0,acetyl sulfisoxazole
+"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,-2.18,1,0.0,"1,1,1,2-Tetrachloroethane"
+1-Butanol,CCCCO,0.0,1,0.0,1-Butanol
+Siduron,CC1CCCCC1NC(=O)Nc1ccccc1,-4.11,1,0.0,Siduron
+"1,3,5-Trichlorobenzene",Clc1cc(Cl)cc(Cl)c1,-4.48,1,0.0,"1,3,5-Trichlorobenzene"
+Furfural,O=Cc1ccco1,-0.1,1,0.0,Furfural
+3-Methylbutan-1-ol,CC(C)CCO,-0.51,1,0.0,3-Methylbutan-1-ol
+piperonal,O=Cc1ccc2c(c1)OCO2,-1.63,1,0.0,piperonal
+2-Methylpropene,C=C(C)C,-2.33,1,0.0,2-Methylpropene
+Benzaldehyde,O=Cc1ccccc1,-1.19,1,0.0,Benzaldehyde
+"2,3-Dimethyl-1,3-Butadiene",C=C(C)C(=C)C,-2.4,1,0.0,"2,3-Dimethyl-1,3-Butadiene"
+Benfuracarb,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2c1OC(C)(C)C2)C(C)C,-4.71,1,0.0,Benfuracarb
+RTI 10,CN1C(=O)c2cccnc2Oc2ccccc21,-3.672,1,0.0,RTI 10
+Fluorene ,c1ccc2c(c1)Cc1ccccc1-2,-5.0,1,0.0,Fluorene 
+Methylcyclohexane ,CC1CCCCC1,-3.85,1,0.0,Methylcyclohexane 
+sulfaguanidine,N=C(N)NS(=O)(=O)c1ccc(N)cc1,-1.99,1,0.0,sulfaguanidine
+Methylparaben,COC(=O)c1ccc(O)cc1,-1.827,1,0.0,Methylparaben
+2-Methyltetrahydrofurane,CC1CCCO1,0.11,1,0.0,2-Methyltetrahydrofurane
+Santonin,CC1=C2C3OC(=O)C(C)C3CCC2(C)C=CC1=O,-3.09,1,0.0,Santonin
+Salicin,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,-0.85,1,0.0,Salicin
+1-Iodopropane,CCCI,-2.29,1,0.0,1-Iodopropane
+Ametryn,CCNc1nc(NC(C)C)nc(SC)n1,-3.04,1,0.0,Ametryn
+1-Propanol,CCCO,0.62,1,0.0,1-Propanol
+Hydroxyprogesterone-17a,CC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-3.817,1,0.0,Hydroxyprogesterone-17a
+2-Pentanol,CCCC(C)O,-0.29,1,0.0,2-Pentanol
+benzoin,O=C(c1ccccc1)C(O)c1ccccc1,-2.85,1,0.0,benzoin
+"2,4-Dimethylphenol",Cc1ccc(O)c(C)c1,-1.19,1,0.0,"2,4-Dimethylphenol"
+m-Chloronitrobenzene ,O=[N+]([O-])c1cccc(Cl)c1,-2.77,1,0.0,m-Chloronitrobenzene 
+ampyrone,Cc1c(N)c(=O)n(-c2ccccc2)n1C,-0.624,1,0.0,ampyrone
+"2,2',4,5'-PCB",Clc1ccc(-c2cc(Cl)ccc2Cl)c(Cl)c1,-6.57,1,0.0,"2,2',4,5'-PCB"
+"Hexachloro-1,3-butadiene",ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,-4.92,1,0.0,"Hexachloro-1,3-butadiene"
+Terbutryn,CCNc1nc(NC(C)(C)C)nc(SC)n1,-4.0,1,0.0,Terbutryn
+3-Methyl-2-pentanol,CCC(C)CCO,-0.71,1,0.0,3-Methyl-2-pentanol
+2-methylpteridine,Cc1ncc2nccnc2n1,-0.12,1,0.0,2-methylpteridine
+Danazol,C#CC1(O)CCC2C3CCC4=Cc5oncc5CC4(C)C3CCC21C,-5.507000000000001,1,0.0,Danazol
+1-Iodobutane,CCCCI,-2.96,1,0.0,1-Iodobutane
+"Digoxin (L1=41,8mg/mL, L2=68,2mg/mL, Z=40,1mg/mL)",CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CC(O)C5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,-4.081,1,0.0,"Digoxin (L1=41,8mg/mL, L2=68,2mg/mL, Z=40,1mg/mL)"
+Benzyltrifluoride,FC(F)(F)c1ccccc1,-2.51,1,0.0,Benzyltrifluoride
+Dihexyl phthalate,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,-6.144,1,0.0,Dihexyl phthalate
+Dibenzothiophene,c1ccc2c(c1)sc1ccccc12,-4.38,1,0.0,Dibenzothiophene
+"2,3',4,4'-PCB",Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1,-7.8,1,0.0,"2,3',4,4'-PCB"
+"2,2',3,3',4,4'-PCB",Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-8.01,1,0.0,"2,2',3,3',4,4'-PCB"
+Warfarin,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,-3.893,1,0.0,Warfarin
+hydrobenzoin,OC(c1ccccc1)C(O)c1ccccc1,-1.93,1,0.0,hydrobenzoin
+Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,-1.66,1,0.0,Dimethyl phthalate
+Ethyl octanoate,CCCCCCCC(=O)OCC,-3.39,1,0.0,Ethyl octanoate
+Diethyldisulfide,CCSSCC,-2.42,1,0.0,Diethyldisulfide
+"1,2-Diethoxyethane ",CCOCCOCC,-0.77,1,0.0,"1,2-Diethoxyethane "
+"1,2,4,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)cc1Cl,-5.56,1,0.0,"1,2,4,5-Tetrachlorobenzene"
+p-benzidine,Nc1ccc(-c2ccc(N)cc2)cc1,-2.7,1,0.0,p-benzidine
+1-Heptene,C=CCCCCC,-3.73,1,0.0,1-Heptene
+Ethirimol,CCCCc1c(C)nc(NCC)[nH]c1=O,-3.028,1,0.0,Ethirimol
+Pentobarbital,CCCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,1,0.0,Pentobarbital
+o-Chloroaniline,Nc1ccccc1Cl,-1.52,1,0.0,o-Chloroaniline
+3-Chloroanisole,COc1cccc(Cl)c1,-2.78,1,0.0,3-Chloroanisole
+Pebulate,CCCCN(CC)C(=O)SCCC,-3.53,1,0.0,Pebulate
+Butyl acetate,CCCCOC=O,-1.37,1,0.0,Butyl acetate
+Prednisolone,CC12C=CC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,-3.18,1,0.0,Prednisolone
+Bromodichloromethane,ClC(Cl)Br,-1.54,1,0.0,Bromodichloromethane
+adrenosterone,CC12CC(=O)C3C(CCC4=CC(=O)CCC43C)C1CCC2=O,-3.48,1,0.0,adrenosterone
+p-terphenyl,c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,-7.11,1,0.0,p-terphenyl
+p-Hydroxybenzaldehyde ,O=Cc1ccc(O)cc1,-0.96,1,0.0,p-Hydroxybenzaldehyde 
+Bromomethane,CBr,-0.79,1,0.0,Bromomethane
+Perfluidone,Cc1cc(S(=O)(=O)c2ccccc2)ccc1NS(=O)(=O)C(F)(F)F,-3.8,1,0.0,Perfluidone
+Coumachlor,CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O,-5.839,1,0.0,Coumachlor
+2-Ethylnaphthalene,CCc1ccc2ccccc2c1,-4.29,1,0.0,2-Ethylnaphthalene
+5-methylcytosine,Cc1c[nH]c(=O)nc1N,-1.4580000000000002,1,0.0,5-methylcytosine
+"2,3,4,5,6-PCB",Clc1c(Cl)c(Cl)c(-c2ccccc2)c(Cl)c1Cl,-7.92,1,0.0,"2,3,4,5,6-PCB"
+benodanil,O=C(Nc1ccccc1)c1ccccc1I,-4.21,1,0.0,benodanil
+Riboflavin,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(CC(O)C(O)C(O)CO)c2cc1C,-3.685,1,0.0,Riboflavin
+o-Fluorobromobenzene,Fc1ccccc1Br,-2.7,1,0.0,o-Fluorobromobenzene
+"2,4-Dichlorophenol ",Oc1ccc(Cl)cc1Cl,-1.55,1,0.0,"2,4-Dichlorophenol "
+Permethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,-6.291,1,0.0,Permethrin
+piroxicam,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,-4.16,1,0.0,piroxicam
+3-Propanoyloxymethylphenytoin,CCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.907,1,0.0,3-Propanoyloxymethylphenytoin
+Cyclopentane ,C1CCCC1,-2.64,1,0.0,Cyclopentane 
+o-Toluidine,Cc1ccccc1N,-2.21,1,0.0,o-Toluidine
+Estragole,C=CCc1ccc(OC)cc1,-2.92,1,0.0,Estragole
+karbutilate,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1,-2.93,1,0.0,karbutilate
+3-Methyl-1-Butene,C=CC(C)C,-2.73,1,0.0,3-Methyl-1-Butene
+2-Hydroxypyridine,Oc1ccccn1,1.02,1,0.0,2-Hydroxypyridine
+Ethane,CC,-1.36,1,0.0,Ethane
+"1,2-Dichlorobenzene",Clc1ccccc1Cl,-3.05,1,0.0,"1,2-Dichlorobenzene"
+mercaptobenzothiazole,Sc1nc2ccccc2s1,-3.18,1,0.0,mercaptobenzothiazole
+"2,2',3,3',4,4',5,5',6,6'-PCB",Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-11.6,1,0.0,"2,2',3,3',4,4',5,5',6,6'-PCB"
+Methoxsalen,COc1c2occc2cc2ccc(=O)oc12,-3.664,1,0.0,Methoxsalen
+Acetamide,CC(N)=O,1.58,1,0.0,Acetamide
+1-Methylnaphthalene,Cc1cccc2ccccc12,-3.7,1,0.0,1-Methylnaphthalene
+Napropamide,CCN(CC)C(=O)C(C)Oc1cccc2ccccc12,-3.57,1,0.0,Napropamide
+"3,3-Dimethyl-2-butanol",CC(O)C(C)(C)C,-0.62,1,0.0,"3,3-Dimethyl-2-butanol"
+Methyl pentanoate,CCCC(=O)OCC,-1.36,1,0.0,Methyl pentanoate
+Menadione,CC1=CC(=O)c2ccccc2C1=O,-3.03,1,0.0,Menadione
+Phenanthrene,c1ccc2c(c1)ccc1ccccc12,-5.26,1,0.0,Phenanthrene
+"2,4-Dimethylpyridine",Cc1ccnc(C)c1,0.38,1,0.0,"2,4-Dimethylpyridine"
+1-Nonanol,CCCCCCCCCO,-3.01,1,0.0,1-Nonanol
+Dibromomethane,BrCBr,-1.17,1,0.0,Dibromomethane
+Dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,-3.59,1,0.0,Dexamethasone
+"2,6-Dimethylnaphthalene ",Cc1ccc2cc(C)ccc2c1,-4.89,1,0.0,"2,6-Dimethylnaphthalene "
+Butylate,CCSC(=O)N(CC(C)C)CC(C)C,-3.68,1,0.0,Butylate
+nitroglycerin,O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],-2.22,1,0.0,nitroglycerin
+m-Nitroaniline,Nc1cccc([N+](=O)[O-])c1,-2.19,1,0.0,m-Nitroaniline
+1-Chlorobutane,CCCCCl,-2.03,1,0.0,1-Chlorobutane
+triforine,O=CNC(N1C=CN(C(NC=O)C(Cl)(Cl)Cl)C=C1)C(Cl)(Cl)Cl,-4.19,1,0.0,triforine
+Fluridone,Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,-4.445,1,0.0,Fluridone
+6-aminochrysene,Nc1cc2c3ccccc3ccc2c2ccccc12,-6.2,1,0.0,6-aminochrysene
+Estrone,CC12CCC3c4ccc(O)cc4CCC3C1CCC2=O,-3.955,1,0.0,Estrone
+RTI 17,CCN1c2ccccc2N(C)C(=S)c2cccnc21,-4.706,1,0.0,RTI 17
+"1,2-Propylene oxide",CC1CO1,-0.59,1,0.0,"1,2-Propylene oxide"
+Nitrazepam,O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1,-3.796,1,0.0,Nitrazepam
+"1,3-diethylthiourea",CCNC(=S)NCC,-1.46,1,0.0,"1,3-diethylthiourea"
+"2,3,5-Trichlorophenol",Oc1cc(Cl)cc(Cl)c1Cl,-2.67,1,0.0,"2,3,5-Trichlorophenol"
+Propyl propanoate,CCCCC(=O)OC,-1.34,1,0.0,Propyl propanoate
+Aniline ,Nc1ccccc1,-0.41,1,0.0,Aniline 
+"1,5-Dimethlnapthalene",Cc1cccc2c(C)cccc12,-4.678999999999999,1,0.0,"1,5-Dimethlnapthalene"
+hydrochlorothiazide,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,-2.63,1,0.0,hydrochlorothiazide
+Acenapthylene,C1=Cc2cccc3cccc1c23,-3.96,1,0.0,Acenapthylene
+Ethyl butyrate,CCCCCOC(=O)CC,-1.28,1,0.0,Ethyl butyrate
+Atratone,CCNc1nc(NC(C)C)nc(OC)n1,-2.084,1,0.0,Atratone
+Benzo(a)pyrene,c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,-8.699,1,0.0,Benzo(a)pyrene
+Bromoethane,CCBr,-1.09,1,0.0,Bromoethane
+3-Hexyne,CCC#CCC,-1.99,1,0.0,3-Hexyne
+Digitoxin,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CCC5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,-5.292999999999999,1,0.0,Digitoxin
+2-Methyl-1-Butene,C=C(C)CC,-2.73,1,0.0,2-Methyl-1-Butene
+8-quinolinol,Oc1cccc2cccnc12,-2.42,1,0.0,8-quinolinol
+"1,2,3,4-Tetrahydronapthalene",c1ccc2c(c1)CCCC2,-4.37,1,0.0,"1,2,3,4-Tetrahydronapthalene"
+phenolphthalein,O=C1OC(c2ccc(O)cc2)(c2ccc(O)cc2)c2ccccc21,-2.9,1,0.0,phenolphthalein
+"1,3,5-Tribromobenzene",Brc1cc(Br)cc(Br)c1,-5.6,1,0.0,"1,3,5-Tribromobenzene"
+Ronnel,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,-5.72,1,0.0,Ronnel
+methylthiouracil,Cc1cc(=O)[nH]c(=S)[nH]1,-2.436,1,0.0,methylthiouracil
+Eugenol,C=CCc1ccc(O)c(OC)c1,-1.56,1,0.0,Eugenol
+5-Allyl-5-isopropylbarbital,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-1.7080000000000002,1,0.0,5-Allyl-5-isopropylbarbital
+Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34,-6.176,1,0.0,Pyrene
+"1,1-Diethoxyethane ",CCOC(C)OCC,-0.43,1,0.0,"1,1-Diethoxyethane "
+Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,-2.338,1,0.0,Clomazone
+2-Butoxyethanol,CCCCOCCO,-0.42,1,0.0,2-Butoxyethanol
+Quintozene,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-5.82,1,0.0,Quintozene
+Flurochloridone,O=C1C(Cl)C(CCl)CN1c1cccc(C(F)(F)F)c1,-4.047,1,0.0,Flurochloridone
+Quinoline,c1ccc2ncccc2c1,-1.3,1,0.0,Quinoline
+methyl gallate,COC(=O)c1cc(O)c(O)c(O)c1,-1.24,1,0.0,methyl gallate
+fluconazole,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,-1.8,1,0.0,fluconazole
+Chlorzoxazone,O=c1[nH]c2cc(Cl)ccc2o1,-2.8310000000000004,1,0.0,Chlorzoxazone
+"2,2',3,4,4',5',6-PCB",Clc1ccc(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,-7.92,1,0.0,"2,2',3,4,4',5',6-PCB"
+alloxan,O=C1NC(=O)C(=O)C(=O)N1,-1.25,1,0.0,alloxan
+"1,3-Dichloropropane",ClCCCCl,-1.62,1,0.0,"1,3-Dichloropropane"
+m-Fluorobromobenzene,Fc1cccc(Br)c1,-2.67,1,0.0,m-Fluorobromobenzene
+p-Chlorobromobenzene,Clc1ccc(Br)cc1,-3.63,1,0.0,p-Chlorobromobenzene
+"2,3-Dimethylbutane",CC(C)C(C)C,-3.65,1,0.0,"2,3-Dimethylbutane"
+1-Butene,C=CCC,-1.94,1,0.0,1-Butene
+"2,2',3,4,5,5'-PCB",Clc1ccc(Cl)c(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c1,-7.68,1,0.0,"2,2',3,4,5,5'-PCB"
+cytosine,Nc1cc[nH]c(=O)n1,-1.155,1,0.0,cytosine
+"1,1,2-Trichlorotrifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,-3.04,1,0.0,"1,1,2-Trichlorotrifluoroethane"
+Propionitrile,CCC#N,0.28,1,0.0,Propionitrile
+"O,P'-DDD",Clc1ccc(C(c2ccccc2Cl)C(Cl)Cl)cc1,-6.51,1,0.0,"O,P'-DDD"
+o-Nitroanisole,COc1ccccc1[N+](=O)[O-],-1.96,1,0.0,o-Nitroanisole
+Prasterone,CC12CCC3C(CC=C4CC(O)CCC43C)C1CCC2=O,-4.12,1,0.0,Prasterone
+Procymidone,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,-4.8,1,0.0,Procymidone
+Benzo[ghi]perylene,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,-9.018,1,0.0,Benzo[ghi]perylene
+Dinoseb,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-3.38,1,0.0,Dinoseb
+meconin,COC1=C(OC)C2C(=O)OCC2C=C1,-1.899,1,0.0,meconin
+Glycerol,OCC(O)CO,1.12,1,0.0,Glycerol
+Guaiacol,COc1ccccc1O,-1.96,2,0.0,Guaiacol|o-Methoxyphenol
+chlorpyrifos,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,-5.67,1,0.0,chlorpyrifos
+9-Methylanthracene,Cc1c2ccccc2cc2ccccc12,-5.89,1,0.0,9-Methylanthracene
+Antipyrene,Cc1cc(=O)n(-c2ccccc2)n1C,0.715,1,0.0,Antipyrene
+Methyl butyl ether ,CCCCOC,-0.99,1,0.0,Methyl butyl ether 
+7-methylpteridine,Cc1cnc2cncnc2n1,-0.8540000000000001,1,0.0,7-methylpteridine
+simazine,CCNc1nc(Cl)nc(NCC)n1,-4.55,1,0.0,simazine
+"N,N-Dimethylacetamide",CC(=O)N(C)C,1.11,1,0.0,"N,N-Dimethylacetamide"
+Simetryn,CSc1nc(N(C)C)nc(N(C)C)n1,-2.676,1,0.0,Simetryn
+Ethylene,C=C,-0.4,1,0.0,Ethylene
+"3,3-Dimethyl-1-butanol",CC(C)(C)CCO,-0.5,1,0.0,"3,3-Dimethyl-1-butanol"
+5-Allyl-5-ethylbarbital,C=CCC1(CC)C(=O)NC(=O)NC1=O,-1.614,1,0.0,5-Allyl-5-ethylbarbital
+"2,3,4-Trichlorophenol",Oc1ccc(Cl)c(Cl)c1Cl,-2.67,1,0.0,"2,3,4-Trichlorophenol"
+Anisole,COc1ccccc1,-1.85,1,0.0,Anisole
+chloropropylate,CC(C)OC(=O)C(O)(c1ccc(Cl)cc1)c1cccc(Cl)c1,-4.53,1,0.0,chloropropylate
+aldosterone,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12,-3.85,1,0.0,aldosterone
+Difenoxuron,COc1ccc(Oc2ccc(NC(=O)N(C)C)cc2)cc1,-4.16,1,0.0,Difenoxuron
+4-Ethyltoluene,CCc1ccc(C)cc1,-3.11,1,0.0,4-Ethyltoluene
+Diisopropylsulfide,CC(C)SC(C)C,-2.24,1,0.0,Diisopropylsulfide
+"1,3-Dinitrobenzene",O=[N+]([O-])c1cccc([N+](=O)[O-])c1,-2.29,1,0.0,"1,3-Dinitrobenzene"
+Ethion,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,-5.54,1,0.0,Ethion
+probarbital,CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.1790000000000003,2,0.06199999999999983,probarbital|5-Ethyl-5-isopropylbarbituric acid
+cortisone acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(=O)CC21C,-4.21,1,0.0,cortisone acetate
+Metronidazole,Cc1ncc([N+](=O)[O-])n1CCO,-1.24,2,0.040000000000000036,Metronidazole|Metranidazole
+p-Chloroaniline,Nc1ccc(Cl)cc1,-1.66,1,0.0,p-Chloroaniline
+"2,2-Dimethylpentanol",CCCC(C)(C)CO,-1.52,1,0.0,"2,2-Dimethylpentanol"
+Furane,c1ccoc1,-0.82,1,0.0,Furane
+Methoproptryne,COCCCNc1nc(NC(C)C)nc(SC)n1,-2.928,1,0.0,Methoproptryne
+Norea,CN(C)C(=O)NC1CC2CC1C1CCCC21,-3.1710000000000003,1,0.0,Norea
+t-Butylbenzene ,CC(C)(C)c1ccccc1,-3.66,1,0.0,t-Butylbenzene 
+kebuzone,CC(=O)CCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.27,1,0.0,kebuzone
+prednisolone acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(O)CC21C,-4.37,1,0.0,prednisolone acetate
+Methyl propyl ether ,CCCOC,-0.39,1,0.0,Methyl propyl ether 
+Isopropyl acetate,CC(=O)OC(C)C,-0.55,1,0.0,Isopropyl acetate
+Bromobenzene,Brc1ccccc1,-2.55,1,0.0,Bromobenzene
+Ethyl-p-hydroxybenzoate ,CCOC(=O)c1ccc(O)cc1,-2.35,1,0.0,Ethyl-p-hydroxybenzoate 
+3-Butanoyloxymethylphenytoin,CCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-5.071000000000001,1,0.0,3-Butanoyloxymethylphenytoin
+testosterone propionate,CCC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-5.37,1,0.0,testosterone propionate
+Coronene,c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,-9.332,1,0.0,Coronene
+allopurinol,O=c1[nH]cnc2[nH]ncc12,-2.266,1,0.0,allopurinol
+Chloroethylene,C=CCl,-1.75,1,0.0,Chloroethylene
+diphenamid,CN(C)C(=O)C(c1ccccc1)c1ccccc1,-2.98,1,0.0,diphenamid
+Tetrabromomethane,BrC(Br)(Br)Br,-3.14,1,0.0,Tetrabromomethane
+RTI 22,CCN1c2cc(N(C)C)cc(C)c2NC(=O)c2cccnc21,-4.871,1,0.0,RTI 22
+phthalimide,O=C1NC(=O)c2ccccc21,-2.61,1,0.0,phthalimide
+Fenarimol,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,-4.38,1,0.0,Fenarimol
+Methyl benzoate ,COC(=O)c1ccccc1,-1.85,1,0.0,Methyl benzoate 
+1-methyluracil,Cn1ccc(=O)[nH]c1=O,-0.807,1,0.0,1-methyluracil
+oxyphenbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O,-3.73,1,0.0,oxyphenbutazone
+"2,2',3,5'-PCB",Clc1ccc(Cl)c(-c2cccc(Cl)c2Cl)c1,-6.47,1,0.0,"2,2',3,5'-PCB"
+Quinethazone,CCC1NC(=O)c2cc(S(N)(=O)=O)c(Cl)cc2N1,-3.29,1,0.0,Quinethazone
+Diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.8,1,0.0,Diuron
+Cyclopentene ,C1=CCCC1,-2.1,1,0.0,Cyclopentene 
+alloxantin,O=C1NC(=O)C(O)(C2(O)C(=O)NC(=O)NC2=O)C(=O)N1,-1.99,1,0.0,alloxantin
+Nonane,CCCCCCCCC,-5.88,1,0.0,Nonane
+2-Chlorophenol,Oc1ccccc1Cl,-1.06,1,0.0,2-Chlorophenol
+5-Methylchrysene,Cc1cc2ccccc2c2ccc3ccccc3c12,-6.59,1,0.0,5-Methylchrysene
+Phenetole,CCOc1ccccc1,-2.33,1,0.0,Phenetole
+ethyl cinnamate,CCOC(=O)C=Cc1ccccc1,-3.0,1,0.0,ethyl cinnamate
+Terbacil,Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,-2.484,1,0.0,Terbacil
+Clonazepam,O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1,-3.499,1,0.0,Clonazepam
+p-Toluenesulfonamide ,Cc1ccc(S(N)(=O)=O)cc1,-1.74,1,0.0,p-Toluenesulfonamide 
+Chlorbufam,C#CC(C)OC(=O)Nc1cccc(Cl)c1,-2.617,1,0.0,Chlorbufam
+2-Methylheptane,CCCCCC(C)C,-5.08,1,0.0,2-Methylheptane
+Cyhalothrin,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.176,1,0.0,Cyhalothrin
+Apazone,CCCC1C(=O)N2C(N(C)C)=Nc3ccc(C)cc3N2C1=O,-3.5380000000000003,1,0.0,Apazone
+Diazepam,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,-3.754,1,0.0,Diazepam
+2-Methyl-3-pentanol,CCC(O)C(C)C,-0.7,1,0.0,2-Methyl-3-pentanol
+fensulfothion,CCOP(=S)(OCC)Oc1ccc(S(C)=O)cc1,-2.3,1,0.0,fensulfothion
+borneol,CC1(C)C2CCC1(C)C(O)C2,-2.32,1,0.0,borneol
+Testosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(O)CCC12,-4.02,1,0.0,Testosterone
+Heptane,CCCCCCC,-4.53,1,0.0,Heptane
+1-Napthol,Oc1cccc2ccccc12,-2.22,1,0.0,1-Napthol
+"cis-1,2-Dimethylcyclohexane",CC1CCCCC1C,-4.3,1,0.0,"cis-1,2-Dimethylcyclohexane"
+Trimazosin,COc1cc2c(N)nc(N3CCN(C(=O)OCC(C)(C)O)CC3)nc2c(OC)c1OC,-3.638,1,0.0,Trimazosin
+Cholanthrene,c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,-7.85,1,0.0,Cholanthrene
+Medrogestone,CC(=O)C1(C)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.27,1,0.0,Medrogestone
+2-Heptanone,CCCCCC(C)=O,-1.45,1,0.0,2-Heptanone
+Acephate,COP(=O)(NC(C)=O)SC,0.54,1,0.0,Acephate
+DEF,CCCCSP(=O)(SCCCC)SCCCC,-5.14,1,0.0,DEF
+phthalamide,O=C1NC(=O)C2C=CC=CC12,-2.932,1,0.0,phthalamide
+Trichlomethiazide,NS(=O)(=O)c1cc2c(cc1Cl)NC(C(Cl)Cl)NS2(=O)=O,-2.68,1,0.0,Trichlomethiazide
+2-Methy-2-Butene,CC=C(C)C,-2.56,1,0.0,2-Methy-2-Butene
+"1,2,4-Trimethylbenzene",Cc1ccc(C)c(C)c1,-3.31,1,0.0,"1,2,4-Trimethylbenzene"
+"2,4,5-Trichlorophenol ",Oc1cc(Cl)c(Cl)cc1Cl,-2.21,1,0.0,"2,4,5-Trichlorophenol "
+phenanthridine,c1ccc2c(c1)cnc1ccccc12,-2.78,1,0.0,phenanthridine
+3-Methyl-3-hexanol,CCCC(C)(O)CC,-0.98,1,0.0,3-Methyl-3-hexanol
+Octane,CCCCCCCC,-5.24,1,0.0,Octane
+Anthracene,c1ccc2cc3ccccc3cc2c1,-6.35,1,0.0,Anthracene
+Phenylhydrazine,NNc1ccccc1,0.07,1,0.0,Phenylhydrazine
+Propionaldehyde,CCC=O,0.58,1,0.0,Propionaldehyde
+Cyclooctane,C1CCCCCCC1,-4.15,1,0.0,Cyclooctane
+"5,5-Diallylbarbital",C=CCC1(CC=C)C(=O)NC(=O)NC1=O,-2.077,1,0.0,"5,5-Diallylbarbital"
+Trichloromethane,ClC(Cl)Cl,-1.17,1,0.0,Trichloromethane
+thiouracil,O=c1ccnc(S)[nH]1,-2.273,1,0.0,thiouracil
+Pencycuron,O=C(Nc1ccccc1)N(Cc1ccc(Cl)cc1)C1CCCC1,-5.915,1,0.0,Pencycuron
+1-Methylcyclohexene ,CC1=CCCCC1,-3.27,1,0.0,1-Methylcyclohexene 
+2-Ethylhexanal,CCCCC(C=O)CC,-2.13,1,0.0,2-Ethylhexanal
+Khellin,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,-3.0210000000000004,1,0.0,Khellin
+Benzo(j)fluoranthene,c1ccc2c3c(ccc2c1)-c1cccc2cccc-3c12,-8.0,1,0.0,Benzo(j)fluoranthene
+2-Ethylbutanal,CCC(C=O)CC,-1.52,1,0.0,2-Ethylbutanal
+Dipropyl ether,CCCOCCC,-1.62,1,0.0,Dipropyl ether
+1-Tetradecanol,CCCCCCCCCCCCCCO,-5.84,1,0.0,1-Tetradecanol
+"2,3,6-Trichlorophenol",Oc1c(Cl)ccc(Cl)c1Cl,-2.64,1,0.0,"2,3,6-Trichlorophenol"
+Urea,NC(N)=O,0.96,1,0.0,Urea
+1-Pentyne,C#CCCC,-1.64,1,0.0,1-Pentyne
+"1,3-Dibromobenzene",Brc1cccc(Br)c1,-3.54,1,0.0,"1,3-Dibromobenzene"
+1-Octadecanol,CCCCCCCCCCCCCCCCCCO,-8.4,1,0.0,1-Octadecanol
+Acetanilide,CC(=O)Nc1ccccc1,-1.33,1,0.0,Acetanilide
+hematein,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,-2.7,1,0.0,hematein
+Isonazid,NNC(=O)c1ccncc1,0.009,1,0.0,Isonazid
+hydroxychlordene,OC1C=CC2C1C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,-5.46,1,0.0,hydroxychlordene
+Isopentyl formate,CC(C)CCOC=O,-1.52,1,0.0,Isopentyl formate
+Acetophenone,CC(=O)c1ccccc1,-1.28,1,0.0,Acetophenone
+biquinoline,c1ccc2nc(-c3ccc4ccccc4n3)ccc2c1,-5.4,1,0.0,biquinoline
+Triethyl phosphate,CCOP(=O)(OCC)OCC,0.43,1,0.0,Triethyl phosphate
+D-fenchone,CC12CCC(C1)C(C)(C)C2=O,-1.85,1,0.0,D-fenchone
+7-methoxypteridine,COc1cnc2cncnc2n1,-0.91,1,0.0,7-methoxypteridine
+Chlordene,ClC1=C(Cl)C2(Cl)C3CC=CC3C1(Cl)C2(Cl)Cl,-5.64,1,0.0,Chlordene
+2-Nitropropane,CC(C)[N+](=O)[O-],-0.62,1,0.0,2-Nitropropane
+Carbazole,c1ccc2c(c1)[nH]c1ccccc12,-5.27,1,0.0,Carbazole
+Erythritol,OCC(O)C(O)CO,0.7,1,0.0,Erythritol
+Risocaine,CCCOC(=O)c1ccc(N)cc1,-2.452,1,0.0,Risocaine
+Azodrin,CNC(=O)C=C(C)OP(=O)(OC)OC,0.6509999999999999,1,0.0,Azodrin
+Succinimide,O=C1CCC(=O)N1,0.3,1,0.0,Succinimide
+"2,3-Dimethylpentane",CCC(C)C(C)C,-4.28,1,0.0,"2,3-Dimethylpentane"
+bupirimate,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C,-4.16,1,0.0,bupirimate
+RTI 16,CCN1c2ncccc2C(=S)N(C)c2cccnc21,-4.634,1,0.0,RTI 16
+RTI 9,CCN1C(=O)c2ccccc2Oc2ccccc21,-3.68,1,0.0,RTI 9
+Tetrahydropyran ,C1CCOCC1,-0.03,1,0.0,Tetrahydropyran 
+1-Heptyne,C#CCCCCC,-3.01,1,0.0,1-Heptyne
+osthole,COc1ccc2ccc(=O)oc2c1CC=C(C)C,-4.314,1,0.0,osthole
+3-Methylcholanthrene,Cc1ccc2c(ccc3c4c5c(cccc5cc32)CC4)c1,-7.92,1,0.0,3-Methylcholanthrene
+Ethyl benzoate ,CCOC(=O)c1ccccc1,-2.32,1,0.0,Ethyl benzoate 
+1-Chloro-2-methylpropane,CC(C)CCl,-2.0,1,0.0,1-Chloro-2-methylpropane
+Ethinyl estradiol,C#CC1(O)CCC2C3CCc4cc(O)ccc4C3CCC21C,-4.3,1,0.0,Ethinyl estradiol
+methyl laurate,CCCCCCCCCCCC(=O)OC,-4.69,1,0.0,methyl laurate
+Di-n-propylsulfide,CCCSCCC,-2.58,1,0.0,Di-n-propylsulfide
+Napthacene,c1ccc2cc3cc4ccccc4cc3cc2c1,-8.6,1,0.0,Napthacene
+1-Bromopentane,CCCCCBr,-3.08,1,0.0,1-Bromopentane
+trans-2-Heptene ,C/C=C/CCCC,-3.82,1,0.0,trans-2-Heptene 
+Pentylcyclopentane,CCCCCC1CCCC1,-6.08,1,0.0,Pentylcyclopentane
+"2,2',3,5,5',6-PCB",Clc1ccc(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1,-7.42,1,0.0,"2,2',3,5,5',6-PCB"
+"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,-2.0,1,0.0,"1,1,1-Trichloroethane"
+Monolinuron,CON(C)C(=O)Nc1ccc(Cl)cc1,-2.57,1,0.0,Monolinuron
+Cyclohexyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCC2)C(=O)N1,-3.06,1,0.0,Cyclohexyl-5-spirobarbituric acid
+dimetan,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1,-0.85,1,0.0,dimetan
+4-Bromotoluene,Cc1ccc(Br)cc1,-3.19,1,0.0,4-Bromotoluene
+Diethyl ether ,CCOCC,-0.09,1,0.0,Diethyl ether 
+Rovral,CC(C)NC(=O)N1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,-4.376,1,0.0,Rovral
+Benfluralin,CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-5.53,1,0.0,Benfluralin
+"2,4,6-Trimethylphenol",Cc1cc(C)c(O)c(C)c1,-2.05,1,0.0,"2,4,6-Trimethylphenol"
+Benzene ,c1ccccc1,-1.64,1,0.0,Benzene 
+p-Chloroiodobenzene,Clc1ccc(I)cc1,-4.03,1,0.0,p-Chloroiodobenzene
+Metoxuron,COc1ccc(NC(=O)N(C)C)cc1Cl,-2.564,1,0.0,Metoxuron
+propachlor,CC(C)N(C(=O)CCl)c1ccccc1,-2.48,1,0.0,propachlor
+Styrene,C=Cc1ccccc1,-2.82,1,0.0,Styrene
+Dimethoxymethane,COCOC,0.48,1,0.0,Dimethoxymethane
+o-Xylene ,Cc1ccccc1C,-2.8,1,0.0,o-Xylene 
+Butan-2-ol,CCC(C)O,0.47,1,0.0,Butan-2-ol
+"1,4-Benzenediol",Oc1ccc(O)cc1,-0.17,1,0.0,"1,4-Benzenediol"
+estriol,CC12CCC3c4ccc(O)cc4CCC3C1CC(O)C2O,-4.955,1,0.0,estriol
+Benzo(b)fluorene,c1ccc2c(c1)Cc1cc3ccccc3cc1-2,-8.04,1,0.0,Benzo(b)fluorene
+hydantoin,O=C1CNC(=O)N1,-0.4,1,0.0,hydantoin
+4-hexylresorcinol,CCCCCCc1ccc(O)cc1O,-2.59,1,0.0,4-hexylresorcinol
+allicin,C=CCSS(=O)CC=C,-0.83,1,0.0,allicin
+Coumaphos,CCOP(=S)(OCC)Oc1ccc2oc(=O)c(Cl)c(C)c2c1,-5.382000000000001,1,0.0,Coumaphos
+"5,6-Dimethylchrysene",Cc1c(C)c2c3ccccc3ccc2c2ccccc12,-7.01,1,0.0,"5,6-Dimethylchrysene"
+Betamethasone-17-valerate,CCCCC(=O)OC1(C(=O)CO)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.71,1,0.0,Betamethasone-17-valerate
+uric acid,O=c1[nH]c(=O)c2[nH]c(=O)[nH]c2[nH]1,-3.93,1,0.0,uric acid
+"2,3,4,6-Tetrachlorophenol",Oc1c(Cl)cc(Cl)c(Cl)c1Cl,-3.1,1,0.0,"2,3,4,6-Tetrachlorophenol"
+"1,3-Dichlorobenzene",Clc1cccc(Cl)c1,-3.04,1,0.0,"1,3-Dichlorobenzene"
+DDT,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,-7.15,1,0.0,DDT
+Isobutyl formate,CC(C)COC=O,-1.01,1,0.0,Isobutyl formate
+thioanisole,CSc1ccccc1,-2.39,1,0.0,thioanisole
+RTI 13,CCN1c2ncccc2C(=O)Nc2c(C(F)(F)F)cc(C)nc21,-4.207,1,0.0,RTI 13
+Hexane ,CCCCCC,-3.84,1,0.0,Hexane 
+methyl nicotinate,COC(=O)c1cccnc1,-0.46,1,0.0,methyl nicotinate
+Bendroflumethiazide,NS(=O)(=O)c1cc2c(cc1C(F)(F)F)NC(Cc1ccccc1)NS2(=O)=O,-3.59,1,0.0,Bendroflumethiazide
+"2,3,3',4,4',5-PCB",Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)cc1Cl,-7.82,1,0.0,"2,3,3',4,4',5-PCB"
+Vinclozolin,C=CC1(C)OC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,-4.925,1,0.0,Vinclozolin
+Cyanazine,CCNc1nc(Cl)nc(NC(C)(C)C#N)n1,-3.15,1,0.0,Cyanazine
+Triphenylene,c1ccc2c(c1)c1ccccc1c1ccccc21,-6.726,1,0.0,Triphenylene
+Dienestrol,CC=C(C(=CC)c1ccc(O)cc1)c1ccc(O)cc1,-4.95,1,0.0,Dienestrol
+Di(2-ethylhexyl)-phthalate,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,-6.96,1,0.0,Di(2-ethylhexyl)-phthalate
+2-Ethyl pyridine,CCc1ccccn1,0.51,1,0.0,2-Ethyl pyridine
+Naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,-2.28,1,0.0,Naled
+Biphenyl,c1ccc(-c2ccccc2)cc1,-4.345,1,0.0,Biphenyl
+"2,2',4,4',6,6'-PCB",Clc1cc(Cl)c(-c2c(Cl)cc(Cl)cc2Cl)c(Cl)c1,-8.71,1,0.0,"2,2',4,4',6,6'-PCB"
+Altretamine,CN(C)c1nc(N(C)C)nc(N(C)C)n1,-3.364,1,0.0,Altretamine
+"2,4-Dimethyl-2-pentanol ",CC(C)CC(C)(C)O,-0.92,1,0.0,"2,4-Dimethyl-2-pentanol "
+Cycloheptyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCCC2)C(=O)N1,-3.168,1,0.0,Cycloheptyl-5-spirobarbituric acid
+Fructose,OCC1OC(O)(CO)C(O)C1O,0.64,1,0.0,Fructose
+"3,5-Dimethylphenol",Cc1cc(C)cc(O)c1,-1.4,1,0.0,"3,5-Dimethylphenol"
+Barban,O=C(Nc1cccc(Cl)c1)OCC#CCCl,-4.37,1,0.0,Barban
+p-Chloroacetanilide,CC(=O)Nc1ccc(Cl)cc1,-2.843,1,0.0,p-Chloroacetanilide
+"2,2',3,4,5,5',6-PCB",Clc1ccc(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c1,-8.94,1,0.0,"2,2',3,4,5,5',6-PCB"
+"2,2-Dimethylbutane",CCC(C)(C)C,-3.55,1,0.0,"2,2-Dimethylbutane"
+N-Methylaniline ,CNc1ccccc1,-1.28,1,0.0,N-Methylaniline 
+"1,4-Pentadiene ",C=CCC=C,-2.09,1,0.0,"1,4-Pentadiene "
+Hydrocortisone 21-acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C,-4.88,1,0.0,Hydrocortisone 21-acetate
+DNOC,Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-1.456,1,0.0,DNOC
+Lorazepam,O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O,-3.604,1,0.0,Lorazepam
+3-Chlorophenol,Oc1cccc(Cl)c1,-0.7,1,0.0,3-Chlorophenol
+m-Chlorobromobenzene,Clc1cccc(Br)c1,-3.21,1,0.0,m-Chlorobromobenzene
+chlorothiazide,NS(=O)(=O)c1cc2c(cc1Cl)N=CNS2(=O)=O,-3.05,1,0.0,chlorothiazide
+5-Methyl-5-ethylbarbituric acid,CCC1(C)C(=O)NC(=O)NC1=O,-1.228,1,0.0,5-Methyl-5-ethylbarbituric acid
+2-Phenoxyethanol,OCCOc1ccccc1,-0.7,1,0.0,2-Phenoxyethanol
+Diphenylmethane,c1ccc(Cc2ccccc2)cc1,-4.08,1,0.0,Diphenylmethane
+3-Octanol,CCCCCC(O)CC,-1.98,1,0.0,3-Octanol
+Flumetralin,CCN(Cc1c(F)cccc1Cl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-6.78,1,0.0,Flumetralin
+Propazine,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,-4.43,1,0.0,Propazine
+2-Methylpentanol,CCCC(C)CO,-1.11,1,0.0,2-Methylpentanol
+2-Methyl-2-hexanol,CCCCC(C)(C)O,-1.08,1,0.0,2-Methyl-2-hexanol
+Ethylbenzene,CCc1ccccc1,-2.77,1,0.0,Ethylbenzene
+5-(3-Methyl-2-butenyl)-5-ethylbarbital,CCC1(CC=C(C)C)C(=O)NC(=O)NC1=O,-2.253,1,0.0,5-(3-Methyl-2-butenyl)-5-ethylbarbital
+Heptachlor,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,-6.317,1,0.0,Heptachlor
+butallylonal,C=C(Br)CC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.647,1,0.0,butallylonal
+Fenpropathrin,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,-6.025,1,0.0,Fenpropathrin
+Methoprene,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,-5.19,1,0.0,Methoprene
+Ethyl propionate,CCOC(=O)CC,-0.66,1,0.0,Ethyl propionate
+Prometryn,CSc1nc(NC(C)C)nc(NC(C)C)n1,-4.1,1,0.0,Prometryn
+Buturon,C#CC(C)N(C)C(=O)Nc1ccc(Cl)cc1,-3.9,1,0.0,Buturon
+"2,3-Dimethylnaphthalene",Cc1cc2ccccc2cc1C,-4.72,1,0.0,"2,3-Dimethylnaphthalene"
+"2,4',5-PCB",Clc1ccc(-c2cc(Cl)ccc2Cl)cc1,-6.25,1,0.0,"2,4',5-PCB"
+"2,3',4,4',5-PCB",Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,-7.39,1,0.0,"2,3',4,4',5-PCB"
+2-cyanoguanidine,N#CN=C(N)N,-0.31,1,0.0,2-cyanoguanidine
+Chloropicrin,O=[N+]([O-])C(Cl)(Cl)Cl,-2.0,1,0.0,Chloropicrin
+"2,6-PCB",Clc1cccc(Cl)c1-c1ccccc1,-5.21,1,0.0,"2,6-PCB"
+p-Methoxybenzaldehyde,COc1ccc(C=O)cc1,-1.49,1,0.0,p-Methoxybenzaldehyde
+4-Nitroacetanilide,CC(=O)Nc1ccc([N+](=O)[O-])cc1,-2.692,1,0.0,4-Nitroacetanilide
+Ethyl heptanoate,CCCCCCC(=O)OCC,-2.74,1,0.0,Ethyl heptanoate
+p-Hydroxyacetanilide,CC(=O)Nc1ccc(O)cc1,-1.03,1,0.0,p-Hydroxyacetanilide
+indazole,c1ccc2[nH]ncc2c1,-2.16,1,0.0,indazole
+triamcinolone acetonide,CC1(C)OC2CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC3(C)C2(C(=O)CO)O1,-4.31,1,0.0,triamcinolone acetonide
+guanine,Nc1nc2[nH]cnc2c(=O)[nH]1,-3.583,1,0.0,guanine
+Methyl acetate,COC(C)=O,0.46,1,0.0,Methyl acetate
+Stanolone,CC12CCC3C(CCC4CC(=O)CCC43C)C1CCC2O,-4.743,1,0.0,Stanolone
+1-Hexene-3-ol,C=CC(O)CCC,-0.59,1,0.0,1-Hexene-3-ol
+norbormide,O=C1NC(=O)C2C3C(C(O)(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,-3.931,1,0.0,norbormide
+Dibutyl ether ,CCCCOCCCC,-1.85,1,0.0,Dibutyl ether 
+1-Dodecanol,CCCCCCCCCCCCO,-4.8,1,0.0,1-Dodecanol
+RTI 6,CCN1c2nc(N(C)CCO)ccc2NC(=O)c2cccnc21,-3.36,1,0.0,RTI 6
+2-Methyl-2-pentanol,CCCC(C)(C)O,-0.49,1,0.0,2-Methyl-2-pentanol
+Flucytosine,Nc1nc(=O)[nH]cc1F,-0.972,1,0.0,Flucytosine
+stadacaine,CCCCOc1ccc(C(=O)OCC)c(N(CC)CC)c1,-3.84,1,0.0,stadacaine
+2-Methyl-2-heptanol,CCCCCC(C)(C)O,-1.72,1,0.0,2-Methyl-2-heptanol
+Hexamethylbenzene,Cc1c(C)c(C)c(C)c(C)c1C,-5.23,1,0.0,Hexamethylbenzene
+Thymol,Cc1ccc(C(C)C)c(O)c1,-2.22,1,0.0,Thymol
+Pteridine,c1cnc2ncncc2n1,0.02,1,0.0,Pteridine
+Parathion,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,-4.66,1,0.0,Parathion
+Methane,C,-0.9,1,0.0,Methane
+indoline,c1ccc2c(c1)CCN2,-1.04,1,0.0,indoline
+1-Nitronapthalene,O=[N+]([O-])c1cccc2ccccc12,-3.54,1,0.0,1-Nitronapthalene
+3-Methyl-2-pentanone,CCC(C)C(C)=O,-0.67,1,0.0,3-Methyl-2-pentanone
+isoguanine,Nc1nc(O)nc2nc[nH]c12,-3.401,1,0.0,isoguanine
+bromadiolone,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,-4.445,1,0.0,bromadiolone
+Nitromethane,C[N+](=O)[O-],0.26,1,0.0,Nitromethane
+Triallate,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,-4.88,1,0.0,Triallate
+"1,5-Hexadiene ",C=CCCC=C,-2.68,1,0.0,"1,5-Hexadiene "
+Indole,c1ccc2[nH]ccc2c1,-1.52,1,0.0,Indole
+Androstenedione,CC12CCC3C(CCC4=CC(=O)CCC43C)C1CCC2=O,-3.69,1,0.0,Androstenedione
+1-Hexene,C=CCCCC,-3.23,1,0.0,1-Hexene
+Xipamide,Cc1cccc(C)c1NC(=O)c1cc(S(N)(=O)=O)c(Cl)cc1O,-3.79,1,0.0,Xipamide
+Ethylcyclohexane,CCC1CCCCC1,-4.25,1,0.0,Ethylcyclohexane
+2-Nonanone,CCCCCCCC(C)=O,-2.58,1,0.0,2-Nonanone
+Mebendazole,COC(=O)Nc1nc2ccc(C(=O)c3ccccc3)cc2[nH]1,-3.88,1,0.0,Mebendazole
+Chloropham,CC(C)OC(=O)Nc1cccc(Cl)c1,-3.38,1,0.0,Chloropham
+RTI 12,CCN1c2ncccc2C(=O)N(C)c2ccc(Cl)nc21,-4.114,1,0.0,RTI 12
+Carbaryl,CNC(=O)Oc1cccc2ccccc12,-3.224,1,0.0,Carbaryl
+Ethyne,C#C,0.29,1,0.0,Ethyne
+"3,5-Dimethylpyridine",Cc1cncc(C)c1,0.38,1,0.0,"3,5-Dimethylpyridine"
+"1,4-Cyclohexadiene",C1=CCC=CC1,-2.06,1,0.0,"1,4-Cyclohexadiene"
+Mecarbam,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,-2.518,1,0.0,Mecarbam
+1-Phenylethanol,CC(O)c1ccccc1,-0.92,1,0.0,1-Phenylethanol
+"1,2-Dichloropropane",CC(Cl)CCl,-1.6,1,0.0,"1,2-Dichloropropane"
+2-Ethyl-2-hexanal,CCCC=C(C=O)CC,-2.46,1,0.0,2-Ethyl-2-hexanal
+Disulfoton,CCOP(=S)(OCC)SCCSCC,-4.23,1,0.0,Disulfoton
+methyltestosterone acetate,CC(=O)OC1(C)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-5.284,1,0.0,methyltestosterone acetate
+"2,4,6-PCB",Clc1ccc(-c2c(Cl)cccc2Cl)cc1,-6.14,1,0.0,"2,4,6-PCB"
+difluron,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1,-6.02,1,0.0,difluron
+Triclosan,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,-4.46,1,0.0,Triclosan
+diisooctyl phthalate,CC(C)CCCCCOC(=O)c1ccccc1C(=O)OCCCCCC(C)C,-6.6370000000000005,1,0.0,diisooctyl phthalate
+Corticosterone,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C(C(=O)CO)CCC12,-3.24,1,0.0,Corticosterone
+"1,3,5-Trimethylbenzene ",Cc1cc(C)cc(C)c1,-3.4,1,0.0,"1,3,5-Trimethylbenzene "
+dioctyl phthalate,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,-5.115,1,0.0,dioctyl phthalate
+1-Pentadecanol,CCCCCCCCCCCCCCCO,-6.35,1,0.0,1-Pentadecanol
+"2,2',6,6'-PCB",Clc1cccc(Cl)c1-c1c(Cl)cccc1Cl,-7.39,1,0.0,"2,2',6,6'-PCB"
+"5,5-Dimethylbarbituric acid",CC1(C)C(=O)NC(=O)NC1=O,-1.742,1,0.0,"5,5-Dimethylbarbituric acid"
+2-Iodopropane,CC(C)I,-2.09,1,0.0,2-Iodopropane
+"1,2-Dinitrobenzene",O=[N+]([O-])c1ccccc1[N+](=O)[O-],-3.1,1,0.0,"1,2-Dinitrobenzene"
+3-Methyl-2-butanone,CC(=O)C(C)C,-0.12,1,0.0,3-Methyl-2-butanone
+Hexadecane,CCCCCCCCCCCCCCCC,-8.4,1,0.0,Hexadecane
+Tricyclazole,Cc1cccc2sc3nncn3c12,-2.07,1,0.0,Tricyclazole
+2-Octanone,CCCCCCC(C)=O,-2.05,1,0.0,2-Octanone
+Methyl nonanoate,CCCCCCCCC(=O)OC,-3.38,1,0.0,Methyl nonanoate
+"1,4-Difluorobenzene",Fc1ccc(F)cc1,-1.97,1,0.0,"1,4-Difluorobenzene"
+Thalidomide,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,-2.676,1,0.0,Thalidomide
+Trifluralin,CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-5.68,1,0.0,Trifluralin
+Ethanol,CCO,1.1,1,0.0,Ethanol
+Cyclopentyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCC2)C(=O)N1,-2.349,1,0.0,Cyclopentyl-5-spirobarbituric acid
+Carbetamide,CCNC(=O)C(C)OC(=O)Nc1ccccc1,-1.83,1,0.0,Carbetamide
+phenothrin,CC(C)=CC1C(C(=O)OCc2cccc(Oc3ccccc3)c2)C1(C)C,-5.24,1,0.0,phenothrin
+Cycluron,CN(C)C(=O)NC1CCCCCCC1,-2.218,1,0.0,Cycluron
+Mirex,ClC1(Cl)C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,-6.8,1,0.0,Mirex
+1-Bromooctane,CCCCCCCCBr,-5.06,1,0.0,1-Bromooctane
+Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,-4.883,1,0.0,Benomyl
+aminopyrine,Cc1c(N(C)C)c(=O)n(-c2ccccc2)n1C,-0.364,1,0.0,aminopyrine
+3-Pentanol,CCC(O)CC,-0.24,1,0.0,3-Pentanol
+p-Nitrotoluene,Cc1ccc([N+](=O)[O-])cc1,-2.49,1,0.0,p-Nitrotoluene
+4-Methylpentanol,CC(C)CCCO,-1.14,1,0.0,4-Methylpentanol
+Norethisterone,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(O)C3CCC21C,-4.57,1,0.0,Norethisterone
+bromopropylate,CC(C)OC(=O)C(O)(c1ccc(Br)cc1)c1ccc(Br)cc1,-4.93,1,0.0,bromopropylate
+Pyrazon,Nc1cnn(-c2ccccc2)c(=O)c1Cl,-2.878,1,0.0,Pyrazon
+2-Methylbutan-2-ol,CCC(C)(C)O,0.15,1,0.0,2-Methylbutan-2-ol
+p-Cresol,Cc1ccc(O)cc1,-0.73,1,0.0,p-Cresol
+Ethyl formate,CCOC=O,0.15,1,0.0,Ethyl formate
+"N,N-Dimethylaniline",CN(C)c1ccccc1,-1.92,1,0.0,"N,N-Dimethylaniline"
+Decalin,C1CCC2CCCCC2C1,-5.19,1,0.0,Decalin
+Butanethiol ,CCCCS,-2.18,1,0.0,Butanethiol 
+Benzo(e)pyrene,c1ccc2c(c1)c1cccc3ccc4cccc2c4c31,-7.8,1,0.0,Benzo(e)pyrene
+Tetrachloroethylene,ClC(Cl)=C(Cl)Cl,-2.54,1,0.0,Tetrachloroethylene
+3-Pentanone,CCC(=O)CC,-0.28,1,0.0,3-Pentanone
+Acrylonitrile,C=CC#N,0.15,1,0.0,Acrylonitrile
+Flumethasone,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,-5.613,1,0.0,Flumethasone
+2-Hexanone,CCCCC(C)=O,-0.8,1,0.0,2-Hexanone
+Terbumeton,CCNc1nc(NC(C)(C)C)nc(OC)n1,-3.239,1,0.0,Terbumeton
+3-Methylheptane,CCCCC(C)CC,-5.16,1,0.0,3-Methylheptane
+"1,2-Dibromoethane",BrCCBr,-1.68,1,0.0,"1,2-Dibromoethane"
+Isoprocarb,CNC(=O)Oc1ccccc1C(C)C,-2.863,1,0.0,Isoprocarb
+Niridazole,O=C1NCCN1c1ncc([N+](=O)[O-])s1,-3.22,1,0.0,Niridazole
+Benzo(a)fluorene,c1ccc2c(c1)Cc1c-2ccc2ccccc12,-6.68,1,0.0,Benzo(a)fluorene
+2-Chloroanisole,COc1ccccc1Cl,-2.46,1,0.0,2-Chloroanisole
+Bromophos,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,-6.09,1,0.0,Bromophos
+Quinonamid,O=C(CC(Cl)Cl)NC1=C(Cl)C(=O)c2ccccc2C1=O,-5.03,1,0.0,Quinonamid
+Methyl acrylate,C=CC(=O)OC,-0.22,1,0.0,Methyl acrylate
+Chloroxuron,CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,-4.89,1,0.0,Chloroxuron
+Azobenzene,c1ccc(N=Nc2ccccc2)cc1,-4.45,1,0.0,Azobenzene
+4-Isopropyltoluene,Cc1ccc(C(C)C)cc1,-3.77,1,0.0,4-Isopropyltoluene
+"2,6-Dichlorophenol",Oc1c(Cl)cccc1Cl,-1.79,1,0.0,"2,6-Dichlorophenol"
+Sucrose,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,0.79,1,0.0,Sucrose
+d-inositol,OC1C(O)C(O)C(O)C(O)C1O,0.35,1,0.0,d-inositol
+Dyphylline,Cn1c(=O)c2c(ncn2CC(O)CO)n(C)c1=O,-0.17,1,0.0,Dyphylline
+Chloramphenicol,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,-2.111,1,0.0,Chloramphenicol
+3-Ethyl-3-pentanol,CCC(O)(CC)CC,-0.85,1,0.0,3-Ethyl-3-pentanol
+Epitostanol,CC12CCC3C(CCC4CC5SC5CC43C)C1CCC2O,-5.41,1,0.0,Epitostanol
+"1,2-Dibromobenzene",Brc1ccccc1Br,-3.5,1,0.0,"1,2-Dibromobenzene"
+"2,4,6-Trichlorophenol",Oc1c(Cl)cc(Cl)cc1Cl,-2.34,1,0.0,"2,4,6-Trichlorophenol"
+oryzalin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],-5.16,1,0.0,oryzalin
+RTI 20,O=C1c2ccccc2Cc2ccccc2N1CCF,-4.799,1,0.0,RTI 20
+"2,4-Dimethyl-3-pentanone",CC(C)C(=O)C(C)C,-1.3,1,0.0,"2,4-Dimethyl-3-pentanone"
+5-(3-Methyl-2-butenyl)-5-isoPrbarbital,CC(C)=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.593,1,0.0,5-(3-Methyl-2-butenyl)-5-isoPrbarbital
+gentisin,COC1=CC2OC3C=CC(O)=CC3C(=O)C2C(O)=C1,-2.943,1,0.0,gentisin
+Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,-0.8759999999999999,1,0.0,Caffeine
+Spironolactone,CC(=O)SC1CC2=CC(=O)CCC2(C)C2CCC3(C)C(CCC34CCC(=O)O4)C12,-4.173,1,0.0,Spironolactone
+"3,4-Dimethylphenol",Cc1ccc(O)cc1C,-1.38,1,0.0,"3,4-Dimethylphenol"
+Diphenyl ether ,c1ccc(Oc2ccccc2)cc1,-3.96,1,0.0,Diphenyl ether 
+"2,2',4,4',5,5'-PCB",Clc1cc(Cl)c(-c2cc(Cl)c(Cl)cc2Cl)cc1Cl,-8.56,1,0.0,"2,2',4,4',5,5'-PCB"
+nicotinamide,NC(=O)c1cccnc1,0.61,1,0.0,nicotinamide
+Thiophenol ,Sc1ccccc1,-2.12,1,0.0,Thiophenol 
+XMC,CNC(=O)Oc1cc(C)cc(C)c1,-2.5810000000000004,1,0.0,XMC
+Chlordane,ClC1=C(Cl)C2(Cl)C3C(Cl)C(Cl)CC3C1(Cl)C2(Cl)Cl,-6.86,1,0.0,Chlordane
+Dimethyldisulfide,CSSC,-1.44,1,0.0,Dimethyldisulfide
+Benzamide,NC(=O)c1ccccc1,-0.96,1,0.0,Benzamide
+o-Chlorobromobenzene,Clc1ccccc1Br,-3.19,1,0.0,o-Chlorobromobenzene
+Monotropitoside,COC(=O)c1ccccc1OC1OC(COC2OCC(O)C(O)C2O)C(O)C(O)C1O,-0.742,1,0.0,Monotropitoside
+3-Heptanol ,CCCCC(O)CC,-1.47,1,0.0,3-Heptanol 
+RTI 15,CCN1c2ncccc2C(=O)Nc2c(C)cc(C)nc21,-4.553999999999999,1,0.0,RTI 15
+"3,5-Dichlorophenol",Oc1cc(Cl)cc(Cl)c1,-1.34,1,0.0,"3,5-Dichlorophenol"
+1-Methylphenanthrene,Cc1cccc2c1ccc1ccccc12,-5.85,1,0.0,1-Methylphenanthrene
+2-Ethyl-1-hexanol,CCCCC(CC)CO,-2.11,1,0.0,2-Ethyl-1-hexanol
+Diallate,CC(C)N(C(=O)SCC(Cl)=CCl)C(C)C,-4.2860000000000005,1,0.0,Diallate
+Toluene ,Cc1ccccc1,-2.21,1,0.0,Toluene 
+Nitrapyrin,Clc1cccc(C(Cl)(Cl)Cl)n1,-3.76,1,0.0,Nitrapyrin
+Cycloheptene,C1=CCCCCC1,-3.18,1,0.0,Cycloheptene
+Thiram,CN(C)C(=S)SSC(=S)N(C)C,-3.9,1,0.0,Thiram
+Griseofulvin,COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O,-3.2460000000000004,1,0.0,Griseofulvin
+1-Decanol,CCCCCCCCCCO,-3.63,1,0.0,1-Decanol
+"3,3-Dimethylpentane",CCC(C)(C)CC,-4.23,1,0.0,"3,3-Dimethylpentane"
+vamidothion,CNC(=O)C(C)SCCSP(=O)(OC)OC,1.144,1,0.0,vamidothion
+"2,3,4,5-Tetrachlorophenol",Oc1cc(Cl)c(Cl)c(Cl)c1Cl,-3.15,1,0.0,"2,3,4,5-Tetrachlorophenol"
+Butyraldehyde,CCCC=O,-0.01,1,0.0,Butyraldehyde
+dexamethasone acetate,CC(=O)OCC(=O)C1(O)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.9,1,0.0,dexamethasone acetate
+Butane,CCCC,-2.57,1,0.0,Butane
+Fluoromethalone,CC(=O)C1(O)CCC2C3CC(C)C4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.099,1,0.0,Fluoromethalone
+Pentachloroethane,ClC(Cl)C(Cl)(Cl)Cl,-2.6,1,0.0,Pentachloroethane
+Diethyl phthalate ,CCOC(=O)c1ccccc1C(=O)OCC,-2.35,1,0.0,Diethyl phthalate 
+2-Methylpropan-1-ol,CC(C)CO,0.1,1,0.0,2-Methylpropan-1-ol
+Isobutylbenzene,CC(C)Cc1ccccc1,-4.12,1,0.0,Isobutylbenzene
+Diiodomethane,ICI,-2.34,1,0.0,Diiodomethane
+4-Heptanol,CCCC(O)CCC,-1.4,1,0.0,4-Heptanol
+Pentyl acetate,CCCCCOC(C)=O,-1.89,1,0.0,Pentyl acetate
+"2,3,5,6-Tetrachlorophenol",Oc1c(Cl)c(Cl)cc(Cl)c1Cl,-3.37,1,0.0,"2,3,5,6-Tetrachlorophenol"
+Propylbenzene ,CCCc1ccccc1,-3.37,1,0.0,Propylbenzene 
+"1,2-Dichlorotetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,-2.74,1,0.0,"1,2-Dichlorotetrafluoroethane"
+2-butenal,CC=CC=O,0.32,1,0.0,2-butenal
+tetramethylurea,CN(C)C(=O)N(C)C,0.94,1,0.0,tetramethylurea
+"1,2,4,5-Tetramethylbenzene",Cc1cc(C)c(C)cc1C,-4.59,1,0.0,"1,2,4,5-Tetramethylbenzene"
+norethindrone acetate,C#CC1(OC(C)=O)CCC2C3CCC4=CC(=O)CCC4C3CCC21C,-4.8,1,0.0,norethindrone acetate
+Ditalimfos,CCOP(=S)(OCC)N1C(=O)c2ccccc2C1=O,-3.35,1,0.0,Ditalimfos
+salicylanilide,O=C(Nc1ccccc1)c1ccccc1O,-3.59,1,0.0,salicylanilide
+Sulfallate,C=C(Cl)CSC(=S)N(CC)CC,-3.39,1,0.0,Sulfallate
+Chloroethane,CCCl,-1.06,1,0.0,Chloroethane
+Mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,-3.24,1,0.0,Mefluidide
+Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,-3.46,1,0.0,Piperine
+cis-2-Pentene,C/C=C\CC,-2.54,1,0.0,cis-2-Pentene
+thiofanox,CNC(=O)ON=C(CSC)C(C)(C)C,-1.62,1,0.0,thiofanox
+Cyclooctyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,-2.982,1,0.0,Cyclooctyl-5-spirobarbituric acid
+butacarb,CNC(=O)Oc1cc(C(C)(C)C)cc(C(C)(C)C)c1,-4.24,1,0.0,butacarb
+Eriodictyol,O=C1CC(c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21,-3.62,1,0.0,Eriodictyol
+Benzophenone,O=C(c1ccccc1)c1ccccc1,-3.12,1,0.0,Benzophenone
+Eicosane,CCCCCCCCCCCCCCCCCCCC,-8.172,1,0.0,Eicosane
+hydrazobenzene,c1ccc(NNc2ccccc2)cc1,-2.92,1,0.0,hydrazobenzene
+2-Ethyl-1-butanol,CCC(CC)CO,-1.17,1,0.0,2-Ethyl-1-butanol
+4-hydroxypyridine,Oc1ccncc1,1.02,1,0.0,4-hydroxypyridine
+"cis 1,2-Dichloroethylene",Cl/C=C\Cl,-1.3,1,0.0,"cis 1,2-Dichloroethylene"
+Methylcyclopentane,CC1CCCC1,-3.3,1,0.0,Methylcyclopentane
+4-Methyl-2-pentanol,CC(C)CC(C)O,-0.8,1,0.0,4-Methyl-2-pentanol
+RTI 11,Cc1ccc2c(c1)C(=O)N(C)c1cc(N)ccc1O2,-3.928,1,0.0,RTI 11
+"2,2-Dimethylpropanol",CC(C)(C)CO,-0.4,1,0.0,"2,2-Dimethylpropanol"
+Triadimefon,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n1cncn1,-3.61,1,0.0,Triadimefon
+Isocarboxazid,Cc1cc(C(=O)NNCc2ccccc2)no1,-2.461,1,0.0,Isocarboxazid
+Propylene,C=CC,-1.08,1,0.0,Propylene
+Dichlorophen,Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,-3.953,1,0.0,Dichlorophen
+Desmedipham,CCOC(=O)Nc1cccc(OC(=O)Nc2ccccc2)c1,-4.632,1,0.0,Desmedipham
+Anthraquinone,O=C1c2ccccc2C(=O)c2ccccc21,-5.19,1,0.0,Anthraquinone
+2-Octanol,CCCCCCC(C)O,-2.09,1,0.0,2-Octanol
+Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,-2.281,1,0.0,Oxycarboxin
+Butylbenzene,CCCCc1ccccc1,-4.06,1,0.0,Butylbenzene
+parabanic acid,O=C1NC(=O)C(=O)N1,-0.4,1,0.0,parabanic acid
+Abate,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,-6.237,1,0.0,Abate
+Chlorthalidone,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,-3.451,1,0.0,Chlorthalidone
+Isobutyl acetate,CC(=O)OCC(C)C,-1.21,1,0.0,Isobutyl acetate
+"2,2,3-Trimethylbutane",CC(C)C(C)(C)C,-4.36,1,0.0,"2,2,3-Trimethylbutane"
+"2,3,3',4,4'6-PCB",Clc1ccc(-c2c(Cl)cc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-7.66,1,0.0,"2,3,3',4,4'6-PCB"
+Phthalonitrile,N#Cc1ccccc1C#N,-2.38,1,0.0,Phthalonitrile
+m-Nitrotoluene,Cc1cccc([N+](=O)[O-])c1,-2.44,1,0.0,m-Nitrotoluene
+halothane,FC(F)(F)C(Cl)Br,-1.71,1,0.0,halothane
+Oxamyl,CNC(=O)ON=C(SC)C(=O)N(C)C,0.106,1,0.0,Oxamyl
+Thiometon,CCSCCSP(=S)(OC)OC,-3.091,1,0.0,Thiometon
+2-Methylbutane,CCC(C)C,-3.18,1,0.0,2-Methylbutane
+Stirofos,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,-4.522,1,0.0,Stirofos

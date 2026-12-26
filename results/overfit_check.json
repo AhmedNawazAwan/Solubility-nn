@@ -1,0 +1,7 @@
+{
+  "n_molecules": 32,
+  "initial_train_loss": 1.0250738859176636,
+  "final_train_loss": 1.0755564915143623e-05,
+  "train_rmse_logS_after_training": 0.007277075678812773,
+  "epochs": 150
+}

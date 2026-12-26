@@ -1,0 +1,112 @@
+id,smiles,y_true,y_pred
+Amigdalin,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,-0.77,-1.1907229951705207
+Thiophene,c1ccsc1,-1.33,-0.5382452038696339
+Butethal,CCCCC1(CC)C(=O)NC(=O)NC1=O,-1.661,-1.8249405381300956
+1-Methylfluorene,Cc1cccc2c1Cc1ccccc1-2,-5.22,-4.683986298896794
+Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,-4.15,-4.57802063471941
+brompyrazone,Nc1cnn(-c2ccccc2)c(=O)c1Br,-3.127,-2.0961767234335906
+nifedipine,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],-4.76,-3.7124848138919706
+"2,7-dimethylquinoline",Cc1ccc2ccc(C)nc2c1,-1.94,-2.564178739184941
+Nitrofen,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,-5.46,-5.278491396056409
+5-Allyl-5-phenylbarbital,C=CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.369,-2.8903968275179635
+Niclosamide,O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,-4.7,-4.989317495147741
+Amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,-2.563,-2.052188895438666
+Metribuzin,CSc1nnc(C(C)(C)C)c(=O)n1N,-2.253,-1.4123188086587544
+RTI 3,Cc1ccc2c(c1)Oc1ncc(N)cc1C(=O)N2C,-3.043,-3.806732303752633
+cycloheximide,CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,-1.13,-2.318708487609948
+Butabarbital,CCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,-1.6642434545561107
+Pyridazine,c1ccnnc1,1.1,0.5481103244600343
+6-hydroxyquinoline,Oc1ccc2ncccc2c1,-2.16,-1.1993136898301968
+nevirapine,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,-3.19,-4.22133293041591
+Isazofos,CCOP(=S)(OCC)Oc1nc(Cl)n(C(C)C)n1,-3.658,-3.3409841539315694
+5-Allyl-5-methylbarbital,C=CCC1(C)C(=O)NC(=O)NC1=O,-1.16,-1.3196611740120154
+norflurazon,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl,-4.046,-3.4520961252276843
+megestrol acetate,CC(=O)OC1(C(C)=O)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.35,-4.773615166952722
+"7,12-Dimethylbenz(a)anthracene",Cc1c2ccccc2c(C)c2c1ccc1ccccc12,-7.02,-7.32553682526984
+Talbutal,C=CCC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.016,-2.1188408602095055
+Pyrolan,Cc1cc(OC(=O)N(C)C)n(-c2ccccc2)n1,-2.09,-2.145450058187296
+"5,5-Diisopropylbarbital",CC(C)C1(C(C)C)C(=O)NC(=O)NC1=O,-2.766,-1.5924402995530582
+Barbital,CCC1(CC)C(=O)NC(=O)NC1=O,-2.4,-1.2422587567559993
+phenobarbital,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.322,-2.818692455119155
+Azintamide,CCN(CC)C(=O)CSc1ccc(Cl)nn1,-1.716,-3.346363737889355
+Cycloheptane,C1CCCCCC1,-3.51,-3.5482387576123116
+Metolazone,Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C,-3.78,-4.452067707128319
+chloralose,OCC(O)C1OC2OC(C(Cl)(Cl)Cl)OC2C1O,-1.84,-2.271774535084047
+5-hydroxyquinoline,Oc1cccc2ncccc12,-2.54,-1.1217974156749915
+metharbital,CCC1(CC)C(=O)NC(=O)N(C)C1=O,-2.23,-0.6573387786828566
+Cycloheptanol,OC1CCCCCC1,-0.88,-1.0320616136149392
+Aldrin,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,-6.307,-6.501630721305908
+phenylbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.81,-4.188938973684358
+Secobarbital,C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O,-2.356,-2.4837592686293166
+Morin,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,-3.083,-3.522547523157789
+Glafenine,O=C(OCC(O)CO)c1ccccc1Nc1ccnc2cc(Cl)ccc12,-4.571000000000001,-4.209631630655907
+RTI 19,CCN1c2ccccc2C(=O)N(C)c2ccccc21,-4.749,-4.005672757706909
+Benzoxazole,c1ccc2ocnc2c1,-1.16,-1.1998044736410345
+Fluvalinate,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.003,-7.968243073810013
+Amitrole,Nc1nc[nH]n1,0.522,-0.5032259864310431
+Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,-5.233,-5.273243594351105
+Minoxidil,Nc1cc(N2CCCCC2)nc(N)[n+]1[O-],-1.989,-2.9471921968172934
+Benzo(k)fluoranthene,c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,-8.49,-7.596093948741363
+Fenoxycarb,CCOC(=O)NCCOc1ccc(Oc2ccccc2)cc1,-4.7,-3.8698360993681185
+RTI 10,CN1C(=O)c2cccnc2Oc2ccccc21,-3.672,-3.3592524377760817
+Fluorene ,c1ccc2c(c1)Cc1ccccc1-2,-5.0,-4.2092925324208625
+Santonin,CC1=C2C3OC(=O)C(C)C3CCC2(C)C=CC1=O,-3.09,-3.419750566950023
+Salicin,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,-0.85,-1.239249028126616
+benzoin,O=C(c1ccccc1)C(O)c1ccccc1,-2.85,-2.492169071749646
+Danazol,C#CC1(O)CCC2C3CCC4=Cc5oncc5CC4(C)C3CCC21C,-5.507000000000001,-5.465238962889525
+Dibenzothiophene,c1ccc2c(c1)sc1ccccc12,-4.38,-4.641259055919278
+Pentobarbital,CCCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,-2.0582551440506824
+adrenosterone,CC12CC(=O)C3C(CCC4=CC(=O)CCC43C)C1CCC2=O,-3.48,-3.90445687947111
+benodanil,O=C(Nc1ccccc1)c1ccccc1I,-4.21,-4.53575042643929
+Fluridone,Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,-4.445,-4.938746241192529
+hydrochlorothiazide,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,-2.63,-3.567081641747195
+8-quinolinol,Oc1cccc2cccnc12,-2.42,-1.104820251760048
+5-Allyl-5-isopropylbarbital,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-1.7080000000000002,-1.79085368630897
+Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34,-6.176,-6.108279982855327
+Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,-2.338,-2.842449165357587
+Quinoline,c1ccc2ncccc2c1,-1.3,-1.6955820406596718
+fluconazole,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,-1.8,-2.0660173165188644
+Chlorzoxazone,O=c1[nH]c2cc(Cl)ccc2o1,-2.8310000000000004,-3.219270819640421
+alloxan,O=C1NC(=O)C(=O)C(=O)N1,-1.25,-0.7196651084579497
+Procymidone,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,-4.8,-4.487205231898641
+5-Allyl-5-ethylbarbital,C=CCC1(CC)C(=O)NC(=O)NC1=O,-1.614,-1.6098440868763646
+Difenoxuron,COc1ccc(Oc2ccc(NC(=O)N(C)C)cc2)cc1,-4.16,-3.9282404854659263
+probarbital,CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.1790000000000003,-1.4026881962618576
+kebuzone,CC(=O)CCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.27,-3.834349957382038
+Fenarimol,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,-4.38,-3.9372303591999587
+oxyphenbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O,-3.73,-3.9126402359301036
+Cholanthrene,c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,-7.85,-7.235792864083461
+Medrogestone,CC(=O)C1(C)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.27,-4.911189904633697
+Trichlomethiazide,NS(=O)(=O)c1cc2c(cc1Cl)NC(C(Cl)Cl)NS2(=O)=O,-2.68,-4.1040411626664035
+"5,5-Diallylbarbital",C=CCC1(CC=C)C(=O)NC(=O)NC1=O,-2.077,-1.9788097310118196
+Khellin,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,-3.0210000000000004,-3.789339766133807
+hematein,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,-2.7,-3.273777306758981
+hydroxychlordene,OC1C=CC2C1C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,-5.46,-5.208348128768247
+Chlordene,ClC1=C(Cl)C2(Cl)C3CC=CC3C1(Cl)C2(Cl)Cl,-5.64,-5.794934670205093
+3-Methylcholanthrene,Cc1ccc2c(ccc3c4c5c(cccc5cc32)CC4)c1,-7.92,-7.719090552893569
+Cyclohexyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCC2)C(=O)N1,-3.06,-2.304426246033633
+Benzo(b)fluorene,c1ccc2c(c1)Cc1cc3ccccc3cc1-2,-8.04,-6.043302184270449
+Triphenylene,c1ccc2c(c1)c1ccccc1c1ccccc21,-6.726,-6.442268874096026
+5-Methyl-5-ethylbarbituric acid,CCC1(C)C(=O)NC(=O)NC1=O,-1.228,-0.9278453402957814
+5-(3-Methyl-2-butenyl)-5-ethylbarbital,CCC1(CC=C(C)C)C(=O)NC(=O)NC1=O,-2.253,-1.5784994432396215
+Heptachlor,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,-6.317,-6.140107745669086
+butallylonal,C=C(Br)CC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.647,-2.9485135116954257
+triamcinolone acetonide,CC1(C)OC2CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC3(C)C2(C(=O)CO)O1,-4.31,-4.250341344214565
+norbormide,O=C1NC(=O)C2C3C(C(O)(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,-3.931,-6.816184573637439
+bromadiolone,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,-4.445,-7.460014556394366
+Xipamide,Cc1cccc(C)c1NC(=O)c1cc(S(N)(=O)=O)c(Cl)cc1O,-3.79,-4.0202669622420775
+Triclosan,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,-4.46,-4.655294978416729
+"5,5-Dimethylbarbituric acid",CC1(C)C(=O)NC(=O)NC1=O,-1.742,-0.6895003239372355
+Mirex,ClC1(Cl)C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,-6.8,-6.114486605527093
+Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,-4.883,-3.4690952940590836
+Pyrazon,Nc1cnn(-c2ccccc2)c(=O)c1Cl,-2.878,-1.8301343165292692
+Niridazole,O=C1NCCN1c1ncc([N+](=O)[O-])s1,-3.22,-3.3296328930532764
+Benzo(a)fluorene,c1ccc2c(c1)Cc1c-2ccc2ccccc12,-6.68,-5.96979785142837
+Chloroxuron,CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,-4.89,-4.486437161415837
+RTI 20,O=C1c2ccccc2Cc2ccccc2N1CCF,-4.799,-4.2473009570498945
+5-(3-Methyl-2-butenyl)-5-isoPrbarbital,CC(C)=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.593,-1.9453870444359649
+Diphenyl ether ,c1ccc(Oc2ccccc2)cc1,-3.96,-3.7421320501950346
+salicylanilide,O=C(Nc1ccccc1)c1ccccc1O,-3.59,-2.6674603598587994
+Eriodictyol,O=C1CC(c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21,-3.62,-3.043139875531973
+Isocarboxazid,Cc1cc(C(=O)NNCc2ccccc2)no1,-2.461,-2.5224395231374412
+Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,-2.281,-2.809623771642198
